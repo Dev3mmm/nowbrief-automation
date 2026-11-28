@@ -893,5 +893,65 @@
     "html": "Related: <a href=\"https://nowbrief.news/news/world/kuwait-drone-attack-two-italians-killed/\">two Italian technicians died in a drone attack on a Kuwait air-defense site</a>."
    }
   ]
+ },
+ {
+  "when_published": 1141,
+  "add_to": [
+   {
+    "post": 1088,
+    "marker": "atoshi-crypto-bridge-hack-atos",
+    "html": "Related: <a href=\"https://nowbrief.news/crypto/altcoins/atoshi-crypto-bridge-hack-atos/\">Atoshi told users to stop trading ATOS after about 201 million tokens were taken from its Ethereum bridge</a>."
+   },
+   {
+    "post": 1091,
+    "marker": "atoshi-crypto-bridge-hack-atos",
+    "html": "Related: <a href=\"https://nowbrief.news/crypto/altcoins/atoshi-crypto-bridge-hack-atos/\">a bridge hack hit the Atoshi ATOS token on Nov 27</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1144,
+  "add_to": [
+   {
+    "post": 1091,
+    "marker": "justin-sun-world-liberty-fraud-claim-wlfi-usd1",
+    "html": "Update: <a href=\"https://nowbrief.news/crypto/regulation/justin-sun-world-liberty-fraud-claim-wlfi-usd1/\">Justin Sun accused World Liberty of fraud as USD1 briefly slipped to about 94 cents</a>."
+   },
+   {
+    "post": 1088,
+    "marker": "justin-sun-world-liberty-fraud-claim-wlfi-usd1",
+    "html": "Related: <a href=\"https://nowbrief.news/crypto/regulation/justin-sun-world-liberty-fraud-claim-wlfi-usd1/\">Justin Sun accused World Liberty Financial of fraud on Nov 28, and WLFI fell by half</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1147,
+  "add_to": [
+   {
+    "post": 829,
+    "marker": "victorian-election-2026-coalition-wins-carroll-loses-seat",
+    "html": "Related: <a href=\"https://nowbrief.news/news/politics/elections/victorian-election-2026-coalition-wins-carroll-loses-seat/\">the Coalition won the Victorian election and Premier Ben Carroll lost his seat</a>."
+   },
+   {
+    "post": 853,
+    "marker": "victorian-election-2026-coalition-wins-carroll-loses-seat",
+    "html": "Related: <a href=\"https://nowbrief.news/news/politics/elections/victorian-election-2026-coalition-wins-carroll-loses-seat/\">Victoria ended 12 years of Labor government on Nov 28</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1150,
+  "add_to": [
+   {
+    "post": 1048,
+    "marker": "afghanistan-school-explosion-kunar-depot",
+    "html": "Related: <a href=\"https://nowbrief.news/news/world/afghanistan-school-explosion-kunar-depot/\">a school explosion in Kunar, Afghanistan, killed at least seven and wounded more than 90</a>."
+   },
+   {
+    "post": 859,
+    "marker": "afghanistan-school-explosion-kunar-depot",
+    "html": "Related: <a href=\"https://nowbrief.news/news/world/afghanistan-school-explosion-kunar-depot/\">an explosion near a school in Kunar province, Afghanistan, on Nov 28</a>."
+   }
+  ]
  }
 ]
