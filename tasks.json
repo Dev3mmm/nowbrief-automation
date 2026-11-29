@@ -953,5 +953,65 @@
     "html": "Related: <a href=\"https://nowbrief.news/news/world/afghanistan-school-explosion-kunar-depot/\">an explosion near a school in Kunar province, Afghanistan, on Nov 28</a>."
    }
   ]
+ },
+ {
+  "when_published": 1176,
+  "add_to": [
+   {
+    "post": 911,
+    "marker": "msci-strategy-removal-nov-30-index-funds",
+    "html": "Update: <a href=\"https://nowbrief.news/crypto/msci-strategy-removal-nov-30-index-funds/\">MSCI deletes Strategy from its USA index after the Nov 30 close</a>, with J.P. Morgan flagging $2.8 billion of passive selling."
+   },
+   {
+    "post": 1014,
+    "marker": "msci-strategy-removal-nov-30-index-funds",
+    "html": "Also in the bitcoin market this week, see <a href=\"https://nowbrief.news/crypto/msci-strategy-removal-nov-30-index-funds/\">why index funds must sell Strategy shares on Monday</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1179,
+  "add_to": [
+   {
+    "post": 1091,
+    "marker": "glamsterdam-upgrade-storage-fee-test",
+    "html": "On the Ethereum side, <a href=\"https://nowbrief.news/crypto/altcoins/glamsterdam-upgrade-storage-fee-test/\">the Glamsterdam upgrade keeps its storage fee rule</a> ahead of the Dec 15 test."
+   },
+   {
+    "post": 1141,
+    "marker": "glamsterdam-upgrade-storage-fee-test",
+    "html": "Related: <a href=\"https://nowbrief.news/crypto/altcoins/glamsterdam-upgrade-storage-fee-test/\">Ethereum developers decide to keep a contested fee change in Glamsterdam</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1182,
+  "add_to": [
+   {
+    "post": 1141,
+    "marker": "college-board-hacked-css-profile-offline",
+    "html": "Another incident this weekend: <a href=\"https://nowbrief.news/news/tech/college-board-hacked-css-profile-offline/\">College Board says attackers likely used AI tools to reach student accounts</a>."
+   },
+   {
+    "post": 1035,
+    "marker": "college-board-hacked-css-profile-offline",
+    "html": "Related: <a href=\"https://nowbrief.news/news/tech/college-board-hacked-css-profile-offline/\">the College Board breach that has the CSS Profile offline</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1185,
+  "add_to": [
+   {
+    "post": 1147,
+    "marker": "supreme-court-assault-weapons-ban-case",
+    "html": "Next in US politics: <a href=\"https://nowbrief.news/news/politics/supreme-court-assault-weapons-ban-case/\">the Supreme Court hears the assault weapons ban case on Dec 2</a>."
+   },
+   {
+    "post": 1011,
+    "marker": "supreme-court-assault-weapons-ban-case",
+    "html": "Related: <a href=\"https://nowbrief.news/news/politics/supreme-court-assault-weapons-ban-case/\">Connecticut and Cook County rifle bans go before the justices</a>."
+   }
+  ]
  }
 ]
