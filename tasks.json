@@ -1013,5 +1013,60 @@
     "html": "Related: <a href=\"https://nowbrief.news/news/politics/supreme-court-assault-weapons-ban-case/\">Connecticut and Cook County rifle bans go before the justices</a>."
    }
   ]
+ },
+ {
+  "when_published": 1232,
+  "add_to": [
+   {
+    "post": 1179,
+    "marker": "spot-ether-etf-outflows-nine-days",
+    "html": "Related: <a href=\"https://nowbrief.news/crypto/altcoins/spot-ether-etf-outflows-nine-days/\">spot ether ETF outflows reach nine straight sessions as ether sinks to $1,633</a>."
+   },
+   {
+    "post": 1091,
+    "marker": "spot-ether-etf-outflows-nine-days",
+    "html": "Also in crypto flows: <a href=\"https://nowbrief.news/crypto/altcoins/spot-ether-etf-outflows-nine-days/\">nine sessions of spot ether ETF outflows through Nov 27</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1235,
+  "add_to": [
+   {
+    "post": 1091,
+    "marker": "tether-stake-russian-investor-bezrodnykh",
+    "html": "Related: <a href=\"https://nowbrief.news/crypto/tether-stake-russian-investor-bezrodnykh/\">the FT names a Russian investor with a multibillion-dollar Tether stake</a>."
+   },
+   {
+    "post": 1144,
+    "marker": "tether-stake-russian-investor-bezrodnykh",
+    "html": "Also this weekend: <a href=\"https://nowbrief.news/crypto/tether-stake-russian-investor-bezrodnykh/\">a Russian investor is reported to hold a multibillion-dollar Tether stake</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1238,
+  "add_to": [
+   {
+    "post": 963,
+    "marker": "polysilicon-tariffs-dec-4-solar",
+    "html": "Next on trade: <a href=\"https://nowbrief.news/finance/economy/polysilicon-tariffs-dec-4-solar/\">polysilicon tariffs start on Dec 4 with a 15% duty and price floors</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1241,
+  "add_to": [
+   {
+    "post": 1017,
+    "marker": "jobs-report-december-2026-fed-hike",
+    "html": "Next on the economy: <a href=\"https://nowbrief.news/finance/markets/jobs-report-december-2026-fed-hike/\">the jobs report on Dec 4 and what it means for the Fed</a>."
+   },
+   {
+    "post": 1168,
+    "marker": "jobs-report-december-2026-fed-hike",
+    "html": "Related: <a href=\"https://nowbrief.news/finance/markets/jobs-report-december-2026-fed-hike/\">the jobs report on Dec 4 and the Fed decision that follows</a>."
+   }
+  ]
  }
 ]
