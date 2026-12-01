@@ -1068,5 +1068,45 @@
     "html": "Related: <a href=\"https://nowbrief.news/finance/markets/jobs-report-december-2026-fed-hike/\">the jobs report on Dec 4 and the Fed decision that follows</a>."
    }
   ]
+ },
+ {
+  "when_published": 1309,
+  "add_to": [
+   {
+    "post": 1232,
+    "marker": "bitcoin-etf-outflows-november-record",
+    "html": "Related: <a href=\"https://nowbrief.news/crypto/bitcoin-etf-outflows-november-record/\">bitcoin ETF outflows hit a record $6.2 billion in November</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1312,
+  "add_to": [
+   {
+    "post": 1235,
+    "marker": "trump-media-bitcoin-loan-notes-repaid",
+    "html": "Related: <a href=\"https://nowbrief.news/crypto/trump-media-bitcoin-loan-notes-repaid/\">Trump Media repays $883.5 million of notes with a bitcoin-backed loan</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1315,
+  "add_to": [
+   {
+    "post": 1280,
+    "marker": "jimmy-lai-assets-ruling-delayed",
+    "html": "Related: <a href=\"https://nowbrief.news/news/world/jimmy-lai-assets-ruling-delayed/\">Hong Kong judges delay the Jimmy Lai assets ruling by up to six months</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1318,
+  "add_to": [
+   {
+    "post": 1238,
+    "marker": "taiwan-nuclear-referendum-result",
+    "html": "Related: <a href=\"https://nowbrief.news/news/politics/taiwan-nuclear-referendum-result/\">the Taiwan nuclear referendum result and what it means for Maanshan</a>."
+   }
+  ]
  }
 ]
