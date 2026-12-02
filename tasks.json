@@ -1108,5 +1108,50 @@
     "html": "Related: <a href=\"https://nowbrief.news/news/politics/taiwan-nuclear-referendum-result/\">the Taiwan nuclear referendum result and what it means for Maanshan</a>."
    }
   ]
+ },
+ {
+  "when_published": 1355,
+  "add_to": [
+   {
+    "post": 1011,
+    "marker": "south-korea-crypto-exchange",
+    "html": "<strong>Related, Dec. 3, 2026:</strong> Rules for crypto platforms are also changing in South Korea, where exchanges must now report cross-border and personal-wallet transfers to the central bank. See <a href=\"https://nowbrief.news/crypto/regulation/south-korea-crypto-exchange/\">our South Korea crypto exchange report</a>."
+   },
+   {
+    "post": 662,
+    "marker": "south-korea-crypto-exchange",
+    "html": "<strong>Related, Dec. 3, 2026:</strong> Another national rulebook took effect on Dec. 3: South Korea now requires exchanges to report certain transfers to its central bank. See <a href=\"https://nowbrief.news/crypto/regulation/south-korea-crypto-exchange/\">the explainer</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1358,
+  "add_to": [
+   {
+    "post": 474,
+    "marker": "xrpl-lending-protocol-delayed",
+    "html": "<strong>Related, Dec. 3, 2026:</strong> On the XRP Ledger, validators pulled support for the planned lending protocol on Dec. 1. See <a href=\"https://nowbrief.news/crypto/altcoins/xrpl-lending-protocol-delayed/\">why the XRPL lending protocol was delayed</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1361,
+  "add_to": [
+   {
+    "post": 1035,
+    "marker": "eu-cloud-gatekeeper-designation",
+    "html": "<strong>Related, Dec. 3, 2026:</strong> Brussels is also weighing rules for the cloud that runs AI workloads. See <a href=\"https://nowbrief.news/news/tech/eu-cloud-gatekeeper-designation/\">the EU cloud gatekeeper decision on AWS and Azure</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1364,
+  "add_to": [
+   {
+    "post": 842,
+    "marker": "anthony-loke-transport-minister",
+    "html": "<strong>Related, Dec. 3, 2026:</strong> In Malaysia, the King ordered Anthony Loke back to the Transport Ministry on Dec. 2. See <a href=\"https://nowbrief.news/news/world/anthony-loke-transport-minister/\">our report</a>."
+   }
+  ]
  }
 ]
