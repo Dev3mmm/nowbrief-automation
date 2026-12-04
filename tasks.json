@@ -1153,5 +1153,60 @@
     "html": "<strong>Related, Dec. 3, 2026:</strong> In Malaysia, the King ordered Anthony Loke back to the Transport Ministry on Dec. 2. See <a href=\"https://nowbrief.news/news/world/anthony-loke-transport-minister/\">our report</a>."
    }
   ]
+ },
+ {
+  "when_published": 1483,
+  "add_to": [
+   {
+    "post": 1309,
+    "marker": "bitcoin-price-crash-nsa-warning",
+    "html": "Update, Dec. 4: bitcoin then had its worst day since February, down 11.8% in 24 hours on Dec. 3. <a href=\"https://nowbrief.news/crypto/bitcoin-price-crash-nsa-warning/\">What drove the Bitcoin price crash</a>."
+   },
+   {
+    "post": 1312,
+    "marker": "bitcoin-price-crash-nsa-warning",
+    "html": "<strong>Related:</strong> the same week bitcoin fell about 12% in a day after an NSA statement on AI and cryptography; the <a href=\"https://nowbrief.news/crypto/bitcoin-price-crash-nsa-warning/\">full breakdown is here</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1486,
+  "add_to": [
+   {
+    "post": 1254,
+    "marker": "rune-christensen-resigns-sky-foundation",
+    "html": "Also in DeFi lending: Sky co-founder Rune Christensen resigned as a foundation director on Dec. 3 after a stUSDS withdrawal squeeze. <a href=\"https://nowbrief.news/crypto/defi/rune-christensen-resigns-sky-foundation/\">Read the details</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1489,
+  "add_to": [
+   {
+    "post": 1241,
+    "marker": "initial-jobless-claims-lowest-since-1969",
+    "html": "Follow-up: weekly claims came in at 181,000, the lowest since 1969, the day before this report. <a href=\"https://nowbrief.news/finance/economy/initial-jobless-claims-lowest-since-1969/\">See the jobless claims numbers</a>."
+   },
+   {
+    "post": 1343,
+    "marker": "initial-jobless-claims-lowest-since-1969",
+    "html": "Labor data ahead of the Fed: <a href=\"https://nowbrief.news/finance/economy/initial-jobless-claims-lowest-since-1969/\">initial jobless claims fell to 181,000</a>, the lowest since May 1969."
+   }
+  ]
+ },
+ {
+  "when_published": 1492,
+  "add_to": [
+   {
+    "post": 691,
+    "marker": "el-nino-2027-strongest-on-record-wmo",
+    "html": "Separately, the UN weather agency says the <a href=\"https://nowbrief.news/news/science/el-nino-2027-strongest-on-record-wmo/\">strongest El Niño on record will last into 2027</a>."
+   },
+   {
+    "post": 809,
+    "marker": "el-nino-2027-strongest-on-record-wmo",
+    "html": "<strong>Related:</strong> the WMO now expects a record El Niño to run to at least March, see <a href=\"https://nowbrief.news/news/science/el-nino-2027-strongest-on-record-wmo/\">the forecast</a>."
+   }
+  ]
  }
 ]
