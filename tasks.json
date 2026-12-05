@@ -1208,5 +1208,55 @@
     "html": "<strong>Related:</strong> the WMO now expects a record El Niño to run to at least March, see <a href=\"https://nowbrief.news/news/science/el-nino-2027-strongest-on-record-wmo/\">the forecast</a>."
    }
   ]
+ },
+ {
+  "when_published": 1563,
+  "add_to": [
+   {
+    "post": 1345,
+    "marker": "john-bolton-prison-sentence-six-months",
+    "html": "<strong>Related:</strong> in another court story, a judge ordered <a href=\"https://nowbrief.news/news/politics/john-bolton-prison-sentence-six-months/\">a six-month prison term for John Bolton</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1566,
+  "add_to": [
+   {
+    "post": 1094,
+    "marker": "christine-lagarde-world-economic-forum-chair",
+    "html": "<strong>Related:</strong> the outgoing ECB chief was <a href=\"https://nowbrief.news/finance/economy/christine-lagarde-world-economic-forum-chair/\">elected World Economic Forum chair</a> on Dec. 4."
+   }
+  ]
+ },
+ {
+  "when_published": 1569,
+  "add_to": [
+   {
+    "post": 1458,
+    "marker": "binance-cold-wallet-post-quantum-program",
+    "html": "<strong>Related:</strong> Binance responded with a <a href=\"https://nowbrief.news/crypto/web3/binance-cold-wallet-post-quantum-program/\">$10 million post-quantum fund and a cold wallet migration</a>."
+   },
+   {
+    "post": 1133,
+    "marker": "binance-cold-wallet-post-quantum-program",
+    "html": "Update: Binance has since announced <a href=\"https://nowbrief.news/crypto/web3/binance-cold-wallet-post-quantum-program/\">a post-quantum support program and cold wallet move</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1572,
+  "add_to": [
+   {
+    "post": 1483,
+    "marker": "standard-chartered-bitcoin-forecast-cut-250000",
+    "html": "<strong>Related:</strong> Standard Chartered then <a href=\"https://nowbrief.news/crypto/standard-chartered-bitcoin-forecast-cut-250000/\">halved its Bitcoin targets</a>, citing quantum and AI risks."
+   },
+   {
+    "post": 1460,
+    "marker": "standard-chartered-bitcoin-forecast-cut-250000",
+    "html": "Bank view: <a href=\"https://nowbrief.news/crypto/standard-chartered-bitcoin-forecast-cut-250000/\">Standard Chartered cut its 2030 Bitcoin target to $250,000</a> over quantum risk."
+   }
+  ]
  }
 ]
