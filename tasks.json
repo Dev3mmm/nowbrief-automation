@@ -1258,5 +1258,50 @@
     "html": "Bank view: <a href=\"https://nowbrief.news/crypto/standard-chartered-bitcoin-forecast-cut-250000/\">Standard Chartered cut its 2030 Bitcoin target to $250,000</a> over quantum risk."
    }
   ]
+ },
+ {
+  "when_published": 1604,
+  "add_to": [
+   {
+    "post": 1563,
+    "marker": "nidal-hasan-execution-fort-hood",
+    "html": "<strong>Related:</strong> A day later the Army carried out <a href=\"https://nowbrief.news/news/politics/nidal-hasan-execution-fort-hood/\">the Nidal Hasan execution at Fort Hood</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1607,
+  "add_to": [
+   {
+    "post": 1232,
+    "marker": "ethereum-exit-queue-tops-entry-queue",
+    "html": "<strong>Related:</strong> Staking exits have since overtaken entries, as the <a href=\"https://nowbrief.news/crypto/ethereum-exit-queue-tops-entry-queue/\">Ethereum exit queue tops the entry queue</a> for the first time in a year."
+   },
+   {
+    "post": 1179,
+    "marker": "ethereum-exit-queue-tops-entry-queue",
+    "html": "Update: the <a href=\"https://nowbrief.news/crypto/ethereum-exit-queue-tops-entry-queue/\">Ethereum exit queue</a> now matters for the Glamsterdam exit-limit proposal."
+   }
+  ]
+ },
+ {
+  "when_published": 1610,
+  "add_to": [
+   {
+    "post": 1444,
+    "marker": "schumer-retire-2028-will-not-seek-reelection",
+    "html": "<strong>Related:</strong> Senate Democratic leader Chuck Schumer later said <a href=\"https://nowbrief.news/news/politics/schumer-retire-2028-will-not-seek-reelection/\">he will not seek re-election in 2028</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1613,
+  "add_to": [
+   {
+    "post": 1309,
+    "marker": "hyperliquid-unlock-schedule-hype-dec-6",
+    "html": "<strong>Related:</strong> Altcoin supply is in focus too, with the <a href=\"https://nowbrief.news/crypto/altcoins/hyperliquid-unlock-schedule-hype-dec-6/\">Hyperliquid unlock schedule</a> showing 9.92M HYPE due Dec. 6."
+   }
+  ]
  }
 ]
