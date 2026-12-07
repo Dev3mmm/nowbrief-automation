@@ -1303,5 +1303,55 @@
     "html": "<strong>Related:</strong> Altcoin supply is in focus too, with the <a href=\"https://nowbrief.news/crypto/altcoins/hyperliquid-unlock-schedule-hype-dec-6/\">Hyperliquid unlock schedule</a> showing 9.92M HYPE due Dec. 6."
    }
   ]
+ },
+ {
+  "when_published": 1708,
+  "add_to": [
+   {
+    "post": 1458,
+    "marker": "tornado-cash-bn254-warning",
+    "html": "<strong>Related:</strong> The quantum scare spilled into DeFi too, with the Ethereum Foundation telling <a href=\"https://nowbrief.news/crypto/defi/tornado-cash-bn254-warning/\">Tornado Cash users to withdraw over the BN254 warning</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1708,
+  "add_to": [
+   {
+    "post": 1683,
+    "marker": "tornado-cash-bn254-warning",
+    "html": "<strong>Related:</strong> A separate cryptography warning followed days later, when the Ethereum Foundation said <a href=\"https://nowbrief.news/crypto/defi/tornado-cash-bn254-warning/\">the BN254 curve behind Tornado Cash should be treated as insecure</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1711,
+  "add_to": [
+   {
+    "post": 803,
+    "marker": "kraken-bank-payward-occ-trust-charter-approval",
+    "html": "<strong>Related:</strong> Kraken's parent Payward has since won conditional OCC approval for <a href=\"https://nowbrief.news/crypto/regulation/kraken-bank-payward-occ-trust-charter-approval/\">a second Kraken bank, a national trust charter</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1714,
+  "add_to": [
+   {
+    "post": 1262,
+    "marker": "mh370-search-resumed-ocean-infinity-60-days",
+    "html": "<strong>Related:</strong> In another aviation story, <a href=\"https://nowbrief.news/news/world/mh370-search-resumed-ocean-infinity-60-days/\">the MH370 search resumed in the southern Indian Ocean</a> on Dec. 6."
+   }
+  ]
+ },
+ {
+  "when_published": 1717,
+  "add_to": [
+   {
+    "post": 1290,
+    "marker": "tesla-spacex-merger-talks-end-valuation",
+    "html": "<strong>Update:</strong> <a href=\"https://nowbrief.news/finance/markets/tesla-spacex-merger-talks-end-valuation/\">The Tesla SpaceX merger talks have ended over valuation</a>, according to a Tesla filing on Dec. 7."
+   }
+  ]
  }
 ]
