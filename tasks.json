@@ -1408,5 +1408,50 @@
     "html": "Another NASA story: <a href=\"https://nowbrief.news/news/science/nasa-roman-telescope-first-images/\">the Roman telescope's first images</a> were released on Dec. 7."
    }
   ]
+ },
+ {
+  "when_published": 1808,
+  "add_to": [
+   {
+    "post": 1708,
+    "marker": "kucoin-eu-sanctions-ban-austria",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/crypto/regulation/kucoin-eu-sanctions-ban-austria/\">the EU proposed a transaction ban on KuCoin</a> on Dec. 8."
+   }
+  ]
+ },
+ {
+  "when_published": 1811,
+  "add_to": [
+   {
+    "post": 1711,
+    "marker": "sec-crypto-custody-broker-dealer-proposal",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/crypto/regulation/sec-crypto-custody-broker-dealer-proposal/\">the SEC's broker-dealer crypto custody proposal</a> followed on Dec. 8."
+   }
+  ]
+ },
+ {
+  "when_published": 1814,
+  "add_to": [
+   {
+    "post": 1694,
+    "marker": "qatar-lng-tanker-umm-slal-hormuz-iran",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/news/world/qatar-lng-tanker-umm-slal-hormuz-iran/\">Qatar says Iran hit its LNG tanker Umm Slal in the same strait</a>."
+   },
+   {
+    "post": 1700,
+    "marker": "qatar-lng-tanker-umm-slal-hormuz-iran",
+    "html": "Gas supply from the Gulf is also under pressure: <a href=\"https://nowbrief.news/news/world/qatar-lng-tanker-umm-slal-hormuz-iran/\">a Qatari LNG tanker was hit near Hormuz</a> on Dec. 7."
+   }
+  ]
+ },
+ {
+  "when_published": 1817,
+  "add_to": [
+   {
+    "post": 1762,
+    "marker": "bennu-asteroid-sample-phosphoesters-nature",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/news/science/bennu-asteroid-sample-phosphoesters-nature/\">Bennu asteroid dust holds the first natural phosphoesters</a>."
+   }
+  ]
  }
 ]
