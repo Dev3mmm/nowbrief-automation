@@ -1453,5 +1453,50 @@
     "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/news/science/bennu-asteroid-sample-phosphoesters-nature/\">Bennu asteroid dust holds the first natural phosphoesters</a>."
    }
   ]
+ },
+ {
+  "when_published": 1870,
+  "add_to": [
+   {
+    "post": 1811,
+    "marker": "fdic-genius-act-final-rule",
+    "html": "Bank regulators are also moving on stablecoins: the FDIC <a href=\"https://nowbrief.news/crypto/regulation/fdic-genius-act-final-rule/\">finalized its GENIUS Act rule</a> on Dec. 10."
+   },
+   {
+    "post": 1091,
+    "marker": "fdic-genius-act-final-rule",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/crypto/regulation/fdic-genius-act-final-rule/\">FDIC sets bank stablecoin issuance rules, effective Jan. 18</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1873,
+  "add_to": [
+   {
+    "post": 1808,
+    "marker": "nigeria-sec-crypto-exchanges-registered",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/crypto/regulation/nigeria-sec-crypto-exchanges-registered/\">Nigeria's SEC has registered Quidax, Luno and BC Access</a>, while KuCoin Nigeria is still waiting."
+   }
+  ]
+ },
+ {
+  "when_published": 1876,
+  "add_to": [
+   {
+    "post": 1404,
+    "marker": "japan-defense-spending-66-trillion-yen",
+    "html": "Defense is one of the budget lines to watch: <a href=\"https://nowbrief.news/news/world/japan-defense-spending-66-trillion-yen/\">Japan plans 66.3 trillion yen over five years</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1879,
+  "add_to": [
+   {
+    "post": 1817,
+    "marker": "seabird-bycatch-gannet-microphones",
+    "html": "Another recent science result: <a href=\"https://nowbrief.news/news/science/seabird-bycatch-gannet-microphones/\">gannets with microphones heard ships that tracking missed</a>."
+   }
+  ]
  }
 ]
