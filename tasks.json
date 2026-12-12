@@ -1498,5 +1498,65 @@
     "html": "Another recent science result: <a href=\"https://nowbrief.news/news/science/seabird-bycatch-gannet-microphones/\">gannets with microphones heard ships that tracking missed</a>."
    }
   ]
+ },
+ {
+  "when_published": 1934,
+  "add_to": [
+   {
+    "post": 1870,
+    "marker": "coinbase-staking-washington-ruling",
+    "html": "Related: <a href=\"https://nowbrief.news/crypto/regulation/coinbase-staking-washington-ruling/\">A Washington judge ruled Coinbase staking is not a security</a>, citing the SEC's own staking statements."
+   },
+   {
+    "post": 1811,
+    "marker": "coinbase-staking-washington-ruling",
+    "html": "Also this week: <a href=\"https://nowbrief.news/crypto/regulation/coinbase-staking-washington-ruling/\">Coinbase wins a Washington staking case and a $4 million fine is set aside</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1937,
+  "add_to": [
+   {
+    "post": 1681,
+    "marker": "goldman-sachs-bitcoin-etf-pulled",
+    "html": "Related: <a href=\"https://nowbrief.news/crypto/regulation/goldman-sachs-bitcoin-etf-pulled/\">Goldman Sachs withdrew its planned bitcoin income ETF</a> a day before launch."
+   },
+   {
+    "post": 1756,
+    "marker": "goldman-sachs-bitcoin-etf-pulled",
+    "html": "Another ETF filing story: <a href=\"https://nowbrief.news/crypto/regulation/goldman-sachs-bitcoin-etf-pulled/\">Goldman Sachs pulled its Bitcoin Premium Income ETF</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1940,
+  "add_to": [
+   {
+    "post": 1876,
+    "marker": "serbia-explosion-baric-plant",
+    "html": "Also in the news: <a href=\"https://nowbrief.news/news/world/serbia-explosion-baric-plant/\">the Serbia explosion at the Barič explosives plant</a>."
+   },
+   {
+    "post": 1814,
+    "marker": "serbia-explosion-baric-plant",
+    "html": "Another world story: <a href=\"https://nowbrief.news/news/world/serbia-explosion-baric-plant/\">11 dead after blasts at a Serbian explosives plant</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1943,
+  "add_to": [
+   {
+    "post": 1879,
+    "marker": "snake-antivenom-horse-antibody",
+    "html": "Another recent science result: <a href=\"https://nowbrief.news/news/science/snake-antivenom-horse-antibody/\">a horse antibody that neutralizes mamba and cobra toxins in mice</a>."
+   },
+   {
+    "post": 1817,
+    "marker": "snake-antivenom-horse-antibody",
+    "html": "More science: <a href=\"https://nowbrief.news/news/science/snake-antivenom-horse-antibody/\">a snake antivenom candidate from a horse</a>."
+   }
+  ]
  }
 ]
