@@ -1558,5 +1558,60 @@
     "html": "More science: <a href=\"https://nowbrief.news/news/science/snake-antivenom-horse-antibody/\">a snake antivenom candidate from a horse</a>."
    }
   ]
+ },
+ {
+  "when_published": 1971,
+  "add_to": [
+   {
+    "post": 1934,
+    "marker": "maxine-waters-house-finance-chair",
+    "html": "Related: <a href=\"https://nowbrief.news/crypto/regulation/maxine-waters-house-finance-chair/\">Maxine Waters won the House Financial Services chair vote 153-107</a>."
+   },
+   {
+    "post": 1870,
+    "marker": "maxine-waters-house-finance-chair",
+    "html": "Also this week: <a href=\"https://nowbrief.news/crypto/regulation/maxine-waters-house-finance-chair/\">the Democrat who opposed the GENIUS Act will chair the House Financial Services Committee</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1974,
+  "add_to": [
+   {
+    "post": 1811,
+    "marker": "dol-401k-rule-crypto-safe-harbor",
+    "html": "Related: <a href=\"https://nowbrief.news/crypto/regulation/dol-401k-rule-crypto-safe-harbor/\">the Labor Department's 401(k) safe harbor for alternative assets</a>."
+   },
+   {
+    "post": 1937,
+    "marker": "dol-401k-rule-crypto-safe-harbor",
+    "html": "More regulation news: <a href=\"https://nowbrief.news/crypto/regulation/dol-401k-rule-crypto-safe-harbor/\">the DOL 401k rule and its crypto link</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1977,
+  "add_to": [
+   {
+    "post": 1940,
+    "marker": "belgium-government-collapses-de-wever",
+    "html": "Also in Europe: <a href=\"https://nowbrief.news/news/world/belgium-government-collapses-de-wever/\">Belgium's government collapsed after De Wever resigned over the budget</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 1980,
+  "add_to": [
+   {
+    "post": 1943,
+    "marker": "elephant-butchery-ethiopia-oldest-tools",
+    "html": "More science: <a href=\"https://nowbrief.news/news/science/elephant-butchery-ethiopia-oldest-tools/\">the oldest known elephant butchery, 2.6 million years old</a>."
+   },
+   {
+    "post": 1879,
+    "marker": "elephant-butchery-ethiopia-oldest-tools",
+    "html": "Another recent science result: <a href=\"https://nowbrief.news/news/science/elephant-butchery-ethiopia-oldest-tools/\">stone tools beside a 10-ton elephant in Ethiopia</a>."
+   }
+  ]
  }
 ]
