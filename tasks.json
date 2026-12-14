@@ -1613,5 +1613,65 @@
     "html": "Another recent science result: <a href=\"https://nowbrief.news/news/science/elephant-butchery-ethiopia-oldest-tools/\">stone tools beside a 10-ton elephant in Ethiopia</a>."
    }
   ]
+ },
+ {
+  "when_published": 2018,
+  "add_to": [
+   {
+    "post": 1940,
+    "marker": "whatsapp-outage-meta-apps-dec-14",
+    "html": "Also today: <a href=\"https://nowbrief.news/news/tech/whatsapp-outage-meta-apps-dec-14/\">the WhatsApp outage that hit Instagram and Facebook</a>."
+   },
+   {
+    "post": 1980,
+    "marker": "whatsapp-outage-meta-apps-dec-14",
+    "html": "Related tech story: <a href=\"https://nowbrief.news/news/tech/whatsapp-outage-meta-apps-dec-14/\">WhatsApp Business and Meta apps stalled on Dec. 14</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2021,
+  "add_to": [
+   {
+    "post": 1971,
+    "marker": "lummis-bill-hold-act-bitcoin-etf-forks",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/crypto/regulation/lummis-bill-hold-act-bitcoin-etf-forks/\">the Lummis bill that would make bitcoin ETFs hold forked coins for 180 days</a>."
+   },
+   {
+    "post": 1937,
+    "marker": "lummis-bill-hold-act-bitcoin-etf-forks",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/crypto/regulation/lummis-bill-hold-act-bitcoin-etf-forks/\">the HOLD Act from Sen. Cynthia Lummis</a> targets how spot bitcoin ETFs treat forks."
+   }
+  ]
+ },
+ {
+  "when_published": 2024,
+  "add_to": [
+   {
+    "post": 1870,
+    "marker": "tether-freeze-usdt-7-billion-total",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/crypto/tether-freeze-usdt-7-billion-total/\">Tether says it has frozen more than $7 billion in USDT</a>."
+   },
+   {
+    "post": 1873,
+    "marker": "tether-freeze-usdt-7-billion-total",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/crypto/tether-freeze-usdt-7-billion-total/\">the Tether freeze USDT total and what it covers</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2027,
+  "add_to": [
+   {
+    "post": 1977,
+    "marker": "south-korea-martial-law-lee-sang-min-final",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/news/world/south-korea-martial-law-lee-sang-min-final/\">South Korea's final nine-year sentence in the martial law case</a>."
+   },
+   {
+    "post": 1919,
+    "marker": "south-korea-martial-law-lee-sang-min-final",
+    "html": "More world news: <a href=\"https://nowbrief.news/news/world/south-korea-martial-law-lee-sang-min-final/\">the Supreme Court ruling on ex-minister Lee Sang-min</a>."
+   }
+  ]
  }
 ]
