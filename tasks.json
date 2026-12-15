@@ -1673,5 +1673,65 @@
     "html": "More world news: <a href=\"https://nowbrief.news/news/world/south-korea-martial-law-lee-sang-min-final/\">the Supreme Court ruling on ex-minister Lee Sang-min</a>."
    }
   ]
+ },
+ {
+  "when_published": 2122,
+  "add_to": [
+   {
+    "post": 2084,
+    "marker": "azure-outage-indigo-287-flights-dec-14",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/news/tech/azure-outage-indigo-287-flights-dec-14/\">the Azure outage that cancelled 287 IndiGo flights</a>."
+   },
+   {
+    "post": 328,
+    "marker": "azure-outage-indigo-287-flights-dec-14",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/news/tech/azure-outage-indigo-287-flights-dec-14/\">the Azure outage that grounded IndiGo flights on Dec. 14</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2125,
+  "add_to": [
+   {
+    "post": 1685,
+    "marker": "doordash-data-breach-273m-emails-ai-tools",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/news/tech/doordash-data-breach-273m-emails-ai-tools/\">the DoorDash data breach, where attackers used AI tools</a>."
+   },
+   {
+    "post": 1182,
+    "marker": "doordash-data-breach-273m-emails-ai-tools",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/news/tech/doordash-data-breach-273m-emails-ai-tools/\">the DoorDash data breach and what users should do</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2128,
+  "add_to": [
+   {
+    "post": 1681,
+    "marker": "bitcoin-liquidations-743m-below-45000",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/crypto/bitcoin-liquidations-743m-below-45000/\">the $743 million bitcoin liquidations as price fell under $45,000</a>."
+   },
+   {
+    "post": 569,
+    "marker": "bitcoin-liquidations-743m-below-45000",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/crypto/bitcoin-liquidations-743m-below-45000/\">bitcoin liquidations and ETF outflows on Dec. 15</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2131,
+  "add_to": [
+   {
+    "post": 1937,
+    "marker": "wisdomtree-tokenized-etf-sec-no-action-letter",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/crypto/regulation/wisdomtree-tokenized-etf-sec-no-action-letter/\">the WisdomTree tokenized ETF and its SEC no-action letter</a>."
+   },
+   {
+    "post": 622,
+    "marker": "wisdomtree-tokenized-etf-sec-no-action-letter",
+    "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/crypto/regulation/wisdomtree-tokenized-etf-sec-no-action-letter/\">the SEC staff letter for a WisdomTree tokenized ETF</a>."
+   }
+  ]
  }
 ]
