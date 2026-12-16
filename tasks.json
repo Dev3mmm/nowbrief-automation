@@ -1733,5 +1733,55 @@
     "html": "<strong>Related:</strong> <a href=\"https://nowbrief.news/crypto/regulation/wisdomtree-tokenized-etf-sec-no-action-letter/\">the SEC staff letter for a WisdomTree tokenized ETF</a>."
    }
   ]
+ },
+ {
+  "when_published": 2191,
+  "add_to": [
+   {
+    "post": 2125,
+    "marker": "sainsburys-data-breach-food-to-order",
+    "html": "<em>Also this week:</em> <a href=\"https://nowbrief.news/news/tech/sainsburys-data-breach-food-to-order/\">Sainsbury's confirmed its own Food to Order breach on Dec. 15</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2194,
+  "add_to": [
+   {
+    "post": 2122,
+    "marker": "omaha-cyber-attack-douglas-county-outage",
+    "html": "<em>Also this week:</em> <a href=\"https://nowbrief.news/news/tech/omaha-cyber-attack-douglas-county-outage/\">a cyberattack has kept Omaha and Douglas County offices on paper since Dec. 13</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2197,
+  "add_to": [
+   {
+    "post": 1937,
+    "marker": "leveraged-bitcoin-etf-graniteshares-nasdaq",
+    "html": "<em>Also this week:</em> <a href=\"https://nowbrief.news/crypto/regulation/leveraged-bitcoin-etf-graniteshares-nasdaq/\">Nasdaq's rule change for GraniteShares 3x bitcoin and ether funds</a>."
+   },
+   {
+    "post": 2131,
+    "marker": "leveraged-bitcoin-etf-graniteshares-nasdaq",
+    "html": "<em>Also this week:</em> <a href=\"https://nowbrief.news/crypto/regulation/leveraged-bitcoin-etf-graniteshares-nasdaq/\">how a leveraged bitcoin ETF got a Nasdaq listing path</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2200,
+  "add_to": [
+   {
+    "post": 2128,
+    "marker": "bitcoin-etf-outflows-fourth-day-dec-15",
+    "html": "<em>Also this week:</em> <a href=\"https://nowbrief.news/crypto/bitcoin-etf-outflows-fourth-day-dec-15/\">spot bitcoin ETF outflows ran four days to Dec. 15</a>."
+   },
+   {
+    "post": 2151,
+    "marker": "bitcoin-etf-outflows-fourth-day-dec-15",
+    "html": "<em>Also this week:</em> <a href=\"https://nowbrief.news/crypto/bitcoin-etf-outflows-fourth-day-dec-15/\">which funds lost money in the four-day bitcoin ETF outflow streak</a>."
+   }
+  ]
  }
 ]
