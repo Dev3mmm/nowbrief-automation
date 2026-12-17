@@ -1783,5 +1783,65 @@
     "html": "<em>Also this week:</em> <a href=\"https://nowbrief.news/crypto/bitcoin-etf-outflows-fourth-day-dec-15/\">which funds lost money in the four-day bitcoin ETF outflow streak</a>."
    }
   ]
+ },
+ {
+  "when_published": 2239,
+  "add_to": [
+   {
+    "post": 2194,
+    "marker": "state-department-cyberattack-offline",
+    "html": "<em>Also this week:</em> <a href=\"https://nowbrief.news/news/tech/state-department-cyberattack-offline/\">the State Department takes systems offline over a possible security incident</a>."
+   },
+   {
+    "post": 2125,
+    "marker": "state-department-cyberattack-offline",
+    "html": "<em>Also this week:</em> <a href=\"https://nowbrief.news/news/tech/state-department-cyberattack-offline/\">a State Department cyberattack is not confirmed as systems go offline</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2242,
+  "add_to": [
+   {
+    "post": 2200,
+    "marker": "bitcoin-short-squeeze-45000-etf-outflows",
+    "html": "<em>Also this week:</em> <a href=\"https://nowbrief.news/crypto/bitcoin-short-squeeze-45000-etf-outflows/\">a bitcoin short squeeze lifted price above $45,000 while ETFs bled a fifth day</a>."
+   },
+   {
+    "post": 2128,
+    "marker": "bitcoin-short-squeeze-45000-etf-outflows",
+    "html": "<em>Also this week:</em> <a href=\"https://nowbrief.news/crypto/bitcoin-short-squeeze-45000-etf-outflows/\">how forced short covering pushed bitcoin back to $45,546</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2245,
+  "add_to": [
+   {
+    "post": 2140,
+    "marker": "bank-of-england-rate-decision-hold-5-4",
+    "html": "<em>Also this week:</em> <a href=\"https://nowbrief.news/finance/economy/bank-of-england-rate-decision-hold-5-4/\">the Bank of England held at 4% by a 5-4 vote after the Fed raised rates</a>."
+   },
+   {
+    "post": 2146,
+    "marker": "bank-of-england-rate-decision-hold-5-4",
+    "html": "<em>Also this week:</em> <a href=\"https://nowbrief.news/finance/economy/bank-of-england-rate-decision-hold-5-4/\">the Bank of England rate decision and the four votes for a rise</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2248,
+  "add_to": [
+   {
+    "post": 2024,
+    "marker": "eu-sanctions-russia-crypto-kucoin-a7",
+    "html": "<em>Also this week:</em> <a href=\"https://nowbrief.news/crypto/regulation/eu-sanctions-russia-crypto-kucoin-a7/\">the EU sanctions Russia crypto firms in a 22nd package, with Kyrgyzstan named</a>."
+   },
+   {
+    "post": 2021,
+    "marker": "eu-sanctions-russia-crypto-kucoin-a7",
+    "html": "<em>Also this week:</em> <a href=\"https://nowbrief.news/crypto/regulation/eu-sanctions-russia-crypto-kucoin-a7/\">how the EU names KuCoin and A7-linked firms in new sanctions</a>."
+   }
+  ]
  }
 ]
