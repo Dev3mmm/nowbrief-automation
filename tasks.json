@@ -1843,5 +1843,60 @@
     "html": "<em>Also this week:</em> <a href=\"https://nowbrief.news/crypto/regulation/eu-sanctions-russia-crypto-kucoin-a7/\">how the EU names KuCoin and A7-linked firms in new sanctions</a>."
    }
   ]
+ },
+ {
+  "when_published": 2347,
+  "add_to": [
+   {
+    "post": 2131,
+    "marker": "defi-lending-pools-sec-statement",
+    "html": "<strong>Related, Dec. 19, 2026:</strong> SEC staff also said on Dec. 16 that some permissionless DeFi lending pools need no registration. See <a href=\"https://nowbrief.news/crypto/regulation/defi-lending-pools-sec-statement/\">the staff statement explained</a>."
+   },
+   {
+    "post": 1254,
+    "marker": "defi-lending-pools-sec-statement",
+    "html": "<strong>Related, Dec. 19, 2026:</strong> The SEC staff has now said which DeFi lending pools it does not treat as securities offerings. See <a href=\"https://nowbrief.news/crypto/regulation/defi-lending-pools-sec-statement/\">our report on the statement</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2350,
+  "add_to": [
+   {
+    "post": 209,
+    "marker": "chainalysis-crypto-theft-report-10-billion",
+    "html": "<strong>Related, Dec. 19, 2026:</strong> Chainalysis now counts more than $10 billion stolen in crypto in 2026, with the Binance hack about 65% of it. See <a href=\"https://nowbrief.news/crypto/chainalysis-crypto-theft-report-10-billion/\">the Chainalysis numbers</a>."
+   },
+   {
+    "post": 2024,
+    "marker": "chainalysis-crypto-theft-report-10-billion",
+    "html": "<strong>Related, Dec. 19, 2026:</strong> A Chainalysis report put 2026 crypto theft above $10 billion, nearly 86% tied to North Korea. See <a href=\"https://nowbrief.news/crypto/chainalysis-crypto-theft-report-10-billion/\">the full breakdown</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2353,
+  "add_to": [
+   {
+    "post": 1977,
+    "marker": "belgium-cyberattack-600000-data-stolen",
+    "html": "<strong>Related, Dec. 19, 2026:</strong> A cyberattack on the Belgian finance department stole data on about 600,000 people. See <a href=\"https://nowbrief.news/news/tech/belgium-cyberattack-600000-data-stolen/\">what was taken</a>."
+   },
+   {
+    "post": 2239,
+    "marker": "belgium-cyberattack-600000-data-stolen",
+    "html": "<strong>Related, Dec. 19, 2026:</strong> Belgium confirmed on Dec. 18 that a cyberattack on its finance department stole personal data on about 600,000 people. See <a href=\"https://nowbrief.news/news/tech/belgium-cyberattack-600000-data-stolen/\">the Belgian case</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2356,
+  "add_to": [
+   {
+    "post": 1702,
+    "marker": "un-secretary-general-race-interim-chief",
+    "html": "<strong>Related, Dec. 19, 2026:</strong> The Security Council meets Dec. 21 to look for an interim secretary-general after 11 failed straw polls. See <a href=\"https://nowbrief.news/news/world/un-secretary-general-race-interim-chief/\">the latest on the race</a>."
+   }
+  ]
  }
 ]
