@@ -14,7 +14,7 @@ jobs:
           python-version: '3.12'
       - run: pip install requests
       - name: creds
-        run: printf 'user: %s\napp_password: %s\n' "$WP_USER" "$WP_APP_PASSWORD" > creds.txt
+        run: python mkcreds.py
         env:
           WP_USER: ${{ secrets.WP_USER }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
@@ -25,4 +25,4 @@ jobs:
       - name: rank math check
         run: python rm_check.py nb.json
       - name: ids
-        run: cat nb.json | grep -E '"post_id"|"focus"'
+        run: grep -E 'post_id|focus' nb.json
