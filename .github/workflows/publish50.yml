@@ -19,7 +19,7 @@ jobs:
           WP_USER: ${{ secrets.WP_USER }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
       - name: recent posts
-        run: python -c "import requests,re;t=open('creds.txt').read();a=(re.search(r'user:\s*(\S+)',t).group(1),re.search(r'app_password:\s*(.+)',t).group(1).strip());r=requests.get('https://nowbrief.news/wp-json/wp/v2/posts?per_page=30&status=publish,future&_fields=id,date,title,link,categories',auth=a);print(r.status_code);[print(p['id'],p['date'],p['link'],p['title']['rendered']) for p in r.json()]"
+        run: python recent.py
       - name: publish
         run: python nbpub.py 1,2,3,4
       - name: rank math check
