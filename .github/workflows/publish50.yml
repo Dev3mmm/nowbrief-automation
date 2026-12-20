@@ -1,0 +1,28 @@
+name: nowbrief-publish-run50
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: run50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: creds
+        run: printf 'user: %s\napp_password: %s\n' "$WP_USER" "$WP_APP_PASSWORD" > creds.txt
+        env:
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+      - name: recent posts
+        run: python -c "import requests,re;t=open('creds.txt').read();a=(re.search(r'user:\s*(\S+)',t).group(1),re.search(r'app_password:\s*(.+)',t).group(1).strip());r=requests.get('https://nowbrief.news/wp-json/wp/v2/posts?per_page=30&status=publish,future&_fields=id,date,title,link,categories',auth=a);print(r.status_code);[print(p['id'],p['date'],p['link'],p['title']['rendered']) for p in r.json()]"
+      - name: publish
+        run: python nbpub.py 1,2,3,4
+      - name: rank math check
+        run: python rm_check.py nb.json
+      - name: ids
+        run: cat nb.json | grep -E '"post_id"|"focus"'

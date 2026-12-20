@@ -1,0 +1,58 @@
+{
+ "1": {
+  "src": "a1.src",
+  "cat": 23,
+  "focus": "sec commissioners confirmed",
+  "slug": "sec-commissioners-confirmed-cftc",
+  "toc": true,
+  "title": "SEC commissioners confirmed: Senate fills four seats at the SEC and CFTC",
+  "seo": "SEC Commissioners Confirmed: 4 Essential Facts on New Seats",
+  "dek": "The Senate confirmed two SEC and two CFTC commissioners on Dec. 20, ending a stretch of single-party control as tokenization rules and prediction markets oversight come to a vote.",
+  "meta": "SEC commissioners confirmed on Dec. 20 include Kristin Johnson and Steven Levine. See who joins the CFTC, what rules they inherit and what senators questioned.",
+  "img": "img/H_sen.webp",
+  "img_alt": "SEC commissioners confirmed news: the Hart Senate Office Building in Washington",
+  "img_caption": "The Hart Senate Office Building in Washington, D.C., released under CC0 by Kurt Kaiser via Wikimedia Commons."
+ },
+ "2": {
+  "src": "a2.src",
+  "cat": 3,
+  "focus": "bitcoin options expiry",
+  "slug": "bitcoin-options-expiry-christmas-deribit",
+  "toc": true,
+  "title": "Bitcoin options expiry: $10 billion of Deribit contracts end on Christmas",
+  "seo": "Bitcoin Options Expiry: 5 Essential Facts for Christmas",
+  "dek": "About $10 billion of Deribit options settle at 8:00 a.m. UTC on Dec. 25, only 16 hours after CME's expiry, while Bitcoin trades near $47,000 in thin holiday markets.",
+  "meta": "The Bitcoin options expiry on Dec. 25 settles 209,588 BTC on Deribit, hours after CME. See the key times, the put-to-call ratio and the price level to watch.",
+  "img": "img/H_btc.webp",
+  "img_alt": "Bitcoin options expiry news: a golden bitcoin coin on a circuit board background",
+  "img_caption": "A golden Bitcoin coin illustration, licensed CC BY-SA 2.0, by Satheesh Sankaran via Wikimedia Commons."
+ },
+ "3": {
+  "src": "a3.src",
+  "cat": 8,
+  "focus": "romania drone attack",
+  "slug": "romania-drone-attack-ships-sulina",
+  "toc": true,
+  "title": "Romania drone attack hits three ships off Sulina, captain still missing",
+  "seo": "Romania Drone Attack: 5 Shocking Facts on the Ship Strikes",
+  "dek": "Romania says Russian drones hit three merchant ships near the Sulina Canal on Dec. 18, setting a tanker on fire and leaving its captain missing, while Moscow blames Kyiv for rising tension.",
+  "meta": "A Romania drone attack hit three merchant ships near Sulina on Dec. 18. See the ships, the missing captain, the debris claim and what Moscow says in reply.",
+  "img": "img/H_ro.webp",
+  "img_alt": "Romania drone attack news: a Romanian navy corvette beside a US destroyer in the Black Sea",
+  "img_caption": "The Romanian corvette ROS Admiral Horia Macellariu (F 265) alongside USS Carney in the Black Sea, a U.S. Navy photo in the public domain, via Wikimedia Commons."
+ },
+ "4": {
+  "src": "a4.src",
+  "cat": 12,
+  "focus": "hokkaido earthquake advisory",
+  "slug": "hokkaido-earthquake-advisory-182-towns",
+  "toc": true,
+  "title": "Hokkaido earthquake advisory covers 182 towns after magnitude 7.4 quake",
+  "seo": "Hokkaido Earthquake Advisory: 7 Essential Facts to Know",
+  "dek": "Japan's weather agency warned of a slightly higher chance of a magnitude 8 quake until Dec. 25 after a 7.4 shock off Hokkaido, but asked for no evacuation and reported no injuries.",
+  "meta": "The Hokkaido earthquake advisory runs until Dec. 25 and covers 182 municipalities. See the 1% risk figure, the damage reported and what residents should do.",
+  "img": "img/H_jp.webp",
+  "img_alt": "Hokkaido earthquake advisory news: the coast at Cape Nosappu near Nemuro",
+  "img_caption": "The coast at Cape Nosappu near Nemuro, Hokkaido, licensed CC BY 3.0, by Douglas P. Perkins via Wikimedia Commons."
+ }
+}
