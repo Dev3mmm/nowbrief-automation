@@ -11,7 +11,8 @@
   "meta": "SEC commissioners confirmed on Dec. 20 include Kristin Johnson and Steven Levine. See who joins the CFTC, what rules they inherit and what senators questioned.",
   "img": "img/H_sen.webp",
   "img_alt": "SEC commissioners confirmed news: the Hart Senate Office Building in Washington",
-  "img_caption": "The Hart Senate Office Building in Washington, D.C., released under CC0 by Kurt Kaiser via Wikimedia Commons."
+  "img_caption": "The Hart Senate Office Building in Washington, D.C., released under CC0 by Kurt Kaiser via Wikimedia Commons.",
+  "post_id": 2397
  },
  "2": {
   "src": "a2.src",
@@ -25,7 +26,8 @@
   "meta": "The Bitcoin options expiry on Dec. 25 settles 209,588 BTC on Deribit, hours after CME. See the key times, the put-to-call ratio and the price level to watch.",
   "img": "img/H_btc.webp",
   "img_alt": "Bitcoin options expiry news: a golden bitcoin coin on a circuit board background",
-  "img_caption": "A golden Bitcoin coin illustration, licensed CC BY-SA 2.0, by Satheesh Sankaran via Wikimedia Commons."
+  "img_caption": "A golden Bitcoin coin illustration, licensed CC BY-SA 2.0, by Satheesh Sankaran via Wikimedia Commons.",
+  "post_id": 2400
  },
  "3": {
   "src": "a3.src",
@@ -39,7 +41,8 @@
   "meta": "A Romania drone attack hit three merchant ships near Sulina on Dec. 18. See the ships, the missing captain, the debris claim and what Moscow says in reply.",
   "img": "img/H_ro.webp",
   "img_alt": "Romania drone attack news: a Romanian navy corvette beside a US destroyer in the Black Sea",
-  "img_caption": "The Romanian corvette ROS Admiral Horia Macellariu (F 265) alongside USS Carney in the Black Sea, a U.S. Navy photo in the public domain, via Wikimedia Commons."
+  "img_caption": "The Romanian corvette ROS Admiral Horia Macellariu (F 265) alongside USS Carney in the Black Sea, a U.S. Navy photo in the public domain, via Wikimedia Commons.",
+  "post_id": 2403
  },
  "4": {
   "src": "a4.src",
@@ -53,6 +56,7 @@
   "meta": "The Hokkaido earthquake advisory runs until Dec. 25 and covers 182 municipalities. See the 1% risk figure, the damage reported and what residents should do.",
   "img": "img/H_jp.webp",
   "img_alt": "Hokkaido earthquake advisory news: the coast at Cape Nosappu near Nemuro",
-  "img_caption": "The coast at Cape Nosappu near Nemuro, Hokkaido, licensed CC BY 3.0, by Douglas P. Perkins via Wikimedia Commons."
+  "img_caption": "The coast at Cape Nosappu near Nemuro, Hokkaido, licensed CC BY 3.0, by Douglas P. Perkins via Wikimedia Commons.",
+  "post_id": 2406
  }
 }
