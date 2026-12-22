@@ -1948,5 +1948,60 @@
     "html": "<strong>Update, Dec. 20, 2026:</strong> the quake was revised to magnitude 7.4 and Japan issued a week-long advisory. See <a href=\"https://nowbrief.news/news/science/hokkaido-earthquake-advisory-182-towns/\">what the advisory covers</a>."
    }
   ]
+ },
+ {
+  "when_published": 2486,
+  "add_to": [
+   {
+    "post": 2200,
+    "marker": "bitcoin-annual-loss-etf-outflows-2026",
+    "html": "<strong>Update, Dec. 22, 2026:</strong> outflows have continued, and bitcoin now risks a first back-to-back <a href=\"https://nowbrief.news/crypto/bitcoin-annual-loss-etf-outflows-2026/\">bitcoin annual loss</a>."
+   },
+   {
+    "post": 2400,
+    "marker": "bitcoin-annual-loss-etf-outflows-2026",
+    "html": "<strong>Related:</strong> bitcoin is down 48.2% in 2026, and <a href=\"https://nowbrief.news/crypto/bitcoin-annual-loss-etf-outflows-2026/\">ETF outflows keep adding to the pressure</a> into year end."
+   }
+  ]
+ },
+ {
+  "when_published": 2489,
+  "add_to": [
+   {
+    "post": 2248,
+    "marker": "hong-kong-crypto-brokers-withdrawals-sfc",
+    "html": "<strong>Related:</strong> Hong Kong has also told <a href=\"https://nowbrief.news/crypto/regulation/hong-kong-crypto-brokers-withdrawals-sfc/\">licensed crypto brokers to secure withdrawals or stop them</a>."
+   },
+   {
+    "post": 2347,
+    "marker": "hong-kong-crypto-brokers-withdrawals-sfc",
+    "html": "<strong>Related:</strong> on the regulatory side, Hong Kong ordered <a href=\"https://nowbrief.news/crypto/regulation/hong-kong-crypto-brokers-withdrawals-sfc/\">crypto brokers to prove withdrawals are secure</a> on Dec. 21."
+   }
+  ]
+ },
+ {
+  "when_published": 2492,
+  "add_to": [
+   {
+    "post": 2224,
+    "marker": "chip-export-controls-congress-china-allies",
+    "html": "<strong>Update, Dec. 22, 2026:</strong> Congress passed <a href=\"https://nowbrief.news/news/tech/chip-export-controls-congress-china-allies/\">chip export controls aimed at China</a>, a new risk for chip stocks."
+   }
+  ]
+ },
+ {
+  "when_published": 2495,
+  "add_to": [
+   {
+    "post": 2403,
+    "marker": "serbia-factory-explosion-death-toll-20",
+    "html": "<strong>Related:</strong> in Serbia, the <a href=\"https://nowbrief.news/news/world/serbia-factory-explosion-death-toll-20/\">Prva Iskra factory explosion</a> has killed 20 and sabotage is not ruled out."
+   },
+   {
+    "post": 2455,
+    "marker": "serbia-factory-explosion-death-toll-20",
+    "html": "<strong>Related:</strong> another security story in the region: the <a href=\"https://nowbrief.news/news/world/serbia-factory-explosion-death-toll-20/\">Serbia factory explosion</a> death toll reached 20 on Dec. 22."
+   }
+  ]
  }
 ]
