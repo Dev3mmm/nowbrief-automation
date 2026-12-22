@@ -1,0 +1,28 @@
+name: nowbrief-publish-run51
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: run51
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: creds
+        run: python mkcreds.py
+        env:
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+      - name: recent posts
+        run: python recent.py
+      - name: publish
+        run: python nbpub.py 1,2,3,4
+      - name: rank math check
+        run: python rm_check.py nb.json
+      - name: ids
+        run: grep -E 'post_id|focus' nb.json

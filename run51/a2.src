@@ -1,0 +1,47 @@
+- Hong Kong crypto brokers must stop withdrawals, the Securities and Futures Commission said on Dec. 21, unless they can show the whole process is secure.
+
+- The regulator based the order on four cases where assets left brokers' pooled client accounts without authorisation, exposing excessive permissions, weak credential protection and slow responses.
+
+- Brokers that cannot meet the standards must end withdrawal services "in an orderly manner", and weak controls could lead to restrictions or suspension of their crypto business.
+
+Hong Kong crypto brokers face a stark choice: secure client withdrawals properly or stop offering them, in a circular the SFC issued on Dec. 21.
+
+## What the SFC ordered of Hong Kong crypto brokers
+
+The circular is titled ["Safeguarding client assets from unauthorised virtual asset withdrawals"](https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC88). It applies to licensed firms that deal in virtual assets for clients. A firm may keep offering withdrawals only if it can show that the entire withdrawal process is secured, including any arrangement with a third party.
+
+The regulator also wants firms to detect and stop unauthorised activity before client assets leave their control. A broker that falls short has to shut down withdrawals in an orderly way. The order is not a market-wide freeze, and firms that already meet the standards can carry on.
+
+## The four hacks behind it
+
+The SFC built the standards on four case studies. In each one, attackers took assets out of omnibus accounts, which are pooled accounts that hold many clients' coins together, at licensed trading platforms.
+
+The same three failings kept appearing. Staff and systems had more permissions than they needed. Credentials were poorly protected. And firms were slow to react when activity looked suspicious.
+
+That last point matters for the Hong Kong crypto rules going forward. Money in a pooled account can move in one transaction, so a delay of a few hours can be the whole loss.
+
+## Controls the Hong Kong crypto regulator expects
+
+The standards ask firms to split permissions so no single login can approve and send a transfer. Transactions need independent verification. Systems should intervene automatically and at once, and staff must be able to step in outside normal business hours.
+
+Withdrawals that were stopped should only restart after the firm has shown the problem is contained, and subject to the SFC's direction. Firms also have to make sure the trading platforms they use apply withdrawal limits to pooled accounts.
+
+!img img/H_hk.webp | The Hong Kong Island skyline across Victoria Harbour on a clear day | Hong Kong Island skyline by WiNG, licensed CC BY-SA 3.0, via Wikimedia Commons.
+
+## What it builds on
+
+The December circular follows guidance the SFC [issued on Feb. 11](https://apps.sfc.hk/edistributionWeb/api/circular/list-content/circular/doc?refNo=26EC5&lang=EN), which set earlier expectations on withdrawal authentication, continuous monitoring and cooperation between brokers and custodians. The new text turns those expectations into a condition for keeping the service.
+
+The SFC also warned that weakened cybersecurity controls or governance failures could bring regulatory action, including restricting or suspending the business involved. Other circulars on the same day covered the security of internet trading systems and the reporting of cyber incidents.
+
+## What it means for Hong Kong crypto users
+
+For most users, nothing changes today. Withdrawals continue at brokers that meet the standards. The risk is at firms that cannot prove they do, where a user might see withdrawals paused while the broker fixes its systems.
+
+The SFC has not published a deadline for existing brokers, saying only that the review should be urgent. Customers who hold coins with a Hong Kong broker can check the firm's notices and the SFC's public register of licensed platforms.
+
+Elsewhere, other regulators have taken a different route to the same problem. The EU's recent [sanctions on Russia-linked crypto firms](https://nowbrief.news/crypto/regulation/eu-sanctions-russia-crypto-kucoin-a7/) targeted who can use exchanges. Hong Kong's order targets how safely exchanges guard what users already hold.
+
+## Sources
+- [Safeguarding client assets from unauthorised virtual asset withdrawals, circular 26EC88](https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC88) (Securities and Futures Commission, Dec. 21, 2026)
+- [Circular on safeguarding client virtual assets relating to withdrawals, 26EC5](https://apps.sfc.hk/edistributionWeb/api/circular/list-content/circular/doc?refNo=26EC5&lang=EN) (Securities and Futures Commission, Feb. 11, 2026)
