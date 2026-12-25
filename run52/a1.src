@@ -1,0 +1,47 @@
+- The Coinbase hack on Christmas Day took corporate funds through a deposit processing bug, the exchange said, and customer assets were not affected.
+
+- Analyst MLM flagged about $80 million in withdrawals, mostly USDC, which were later swapped for roughly 38,000 ETH and 18.7 million DAI. Coinbase has not confirmed that figure.
+
+- Coinbase says the bug is fixed, no systems or accounts were accessed, and it is trying to recover the money.
+
+Coinbase confirmed on Dec. 25 that attackers took corporate funds from the exchange by abusing a bug in how it processes deposits.
+
+## What Coinbase said about the hack
+
+The company's account is short. Coinbase Support wrote on X that attackers [exploited a deposit processing bug](https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe) to steal what it called a "small amount" of corporate cash, and that the hole has been closed. Chief information security officer Jeff Lunglhofer said the team found the bug on Friday morning.
+
+The statement also draws a line around the damage. "There was no access to Coinbase systems or accounts," Coinbase said, and customer assets and exchange operations were not affected. The company added that it is pursuing those responsible and working to recover the funds.
+
+When Cointelegraph asked for comment, Coinbase pointed back to those posts. It did not give a loss figure and did not say whether the withdrawals that analysts spotted were part of the same incident.
+
+## What the chain shows about the Coinbase hack
+
+The number in circulation comes from outside the company. An on-chain analyst who posts as MLM said roughly $80 million left Coinbase over several hours, mostly in USDC with the remainder in cbBTC. The wallet behind those withdrawals then swapped the assets for about 38,000 ETH, worth around $61 million, and 18.7 million DAI.
+
+Swapping into ETH and DAI is a familiar step. USDC can be frozen by its issuer, so an attacker who wants to hold on to proceeds often moves into assets that are harder to block. That is a reading of the pattern, not something Coinbase has said about this case.
+
+Lookonchain, another tracker, put the loss at about $85.6 million, according to a [roundup from The Inference](https://theinference.org/article/thieves-exploited-a-coinbase-deposit-bug-for-an-estimated-85-6-million-of-corporate-cash). The two estimates differ by about $5 million, and neither has been matched to an official count.
+
+## Small amount, large withdrawals
+
+The gap between the wording and the tracking is the real story of the Coinbase hack. "Small amount" is relative. For a company that reports billions in quarterly revenue, tens of millions may be small. For an analyst reading a ledger, $80 million in a few hours is a large and unusual outflow.
+
+Until Coinbase publishes a figure for the Coinbase hack, the safest way to describe it is as a reported loss in the tens of millions that the company has not itself quantified.
+
+!img img/H_cb.webp | A close-up of a physical Ethereum coin on a pile of euro cent coins | Ethereum coin close-up by Ivan Radic, licensed CC BY 2.0, via Wikimedia Commons.
+
+## Why the Coinbase hack began with a deposit bug
+
+A deposit processing flaw is different from a stolen password or a breached server. It sits in the logic that decides when a deposit counts as real. If the system credits an account before a deposit is truly confirmed, or credits it more than once, the account holder can withdraw value that was never there.
+
+That fits what Coinbase describes, since it says corporate funds were taken and its systems were never accessed. It does not prove the mechanism of the Coinbase hack. Coinbase has not published a technical write-up, and any description of the exact flaw would be a guess.
+
+## What users can do after the Coinbase hack
+
+Customers do not need to move anything on the strength of what is known. Coinbase says customer funds are safe, and no one has reported user balances changing. Still, a few habits are worth keeping on any exchange: turn on app-based two-factor login, use the withdrawal allowlist if the platform offers one, and treat any message about "recovering" funds as a likely scam.
+
+The open questions are plain. How much was taken, whether any of it comes back, and what exactly failed. Coinbase has promised to pursue the people responsible, and it will face pressure to say more once the holiday weekend ends.
+
+## Sources
+- [Coinbase Confirms Exploit Amid $80M Withdrawal Reports](https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe) (Cointelegraph, Dec. 25, 2026)
+- [Coinbase loses estimated $85.6 million in corporate cash to deposit bug](https://theinference.org/article/thieves-exploited-a-coinbase-deposit-bug-for-an-estimated-85-6-million-of-corporate-cash) (The Inference, Dec. 25, 2026)

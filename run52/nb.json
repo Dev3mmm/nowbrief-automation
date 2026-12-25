@@ -1,0 +1,58 @@
+{
+ "1": {
+  "src": "a1.src",
+  "cat": 3,
+  "focus": "coinbase hack",
+  "slug": "coinbase-hack-deposit-bug-christmas",
+  "toc": true,
+  "title": "Coinbase hack: attackers drain corporate funds via a deposit bug",
+  "seo": "Coinbase Hack: 5 Critical Facts on the Deposit Bug Theft",
+  "dek": "Coinbase says attackers exploited a deposit processing bug on Christmas Day to take corporate funds, while analysts track about $80 million in withdrawals the exchange has not confirmed.",
+  "meta": "The Coinbase hack on Dec. 25 took corporate funds via a deposit bug. See what Coinbase confirmed, the $80 million analysts traced and what remains unknown.",
+  "img": "img/H_cb.webp",
+  "img_alt": "Coinbase hack news: a physical Ethereum coin on euro cent coins",
+  "img_caption": "Ethereum coin close-up by Ivan Radic, licensed CC BY 2.0, via Wikimedia Commons."
+ },
+ "2": {
+  "src": "a2.src",
+  "cat": 23,
+  "focus": "japan crypto tax",
+  "slug": "japan-crypto-tax-jba-fy2027-requests",
+  "toc": false,
+  "title": "Japan crypto tax: industry asks to defer tax on token swaps",
+  "seo": "Japan Crypto Tax: 9 Essential Requests From the JBA for 2027",
+  "dek": "The Japan Blockchain Association asked the government on Dec. 25 to defer tax on crypto swaps and tax staking rewards at 20.315% instead of rates reaching 55.945%.",
+  "meta": "Japan crypto tax reform is back: the JBA filed nine fiscal 2027 requests on Dec. 25, from swap deferral to a 20.315% staking rate. See what each would change.",
+  "img": "img/H_jp.webp",
+  "img_alt": "Japan crypto tax news: the Tokyo skyline seen from the Tokyo Skytree",
+  "img_caption": "Tokyo skyline seen from Tokyo Skytree by Ruthsic, licensed CC BY-SA 4.0, via Wikimedia Commons."
+ },
+ "3": {
+  "src": "a3.src",
+  "cat": 9,
+  "focus": "somali refugees",
+  "slug": "somali-refugees-judge-blocks-deportation",
+  "toc": true,
+  "title": "Somali refugees get a reprieve as a Boston judge halts deportation",
+  "seo": "Somali Refugees: 4,400 Protected as Judge Halts Deportation",
+  "dek": "A federal judge in Boston paused the administration's plan to deport Somali refugees through Jan. 8, as plaintiffs argue it targets a whole nationality without individual review.",
+  "meta": "A Boston judge paused the plan to deport Somali refugees through Jan. 8. See who is covered, what Rubio and DHS said and why the stay is not a final ruling.",
+  "img": "img/H_bos.webp",
+  "img_alt": "Somali refugees news: the Moakley federal courthouse in Boston",
+  "img_caption": "John Joseph Moakley United States Courthouse by 4300streetcar, licensed CC BY 4.0, via Wikimedia Commons."
+ },
+ "4": {
+  "src": "a4.src",
+  "cat": 9,
+  "focus": "epstein veto override",
+  "slug": "epstein-veto-override-congress-vote",
+  "toc": false,
+  "title": "Epstein veto override: Congress makes the second files bill law",
+  "seo": "Epstein Veto Override: 5 Key Facts on the 415-5 and 98-1 Votes",
+  "dek": "Congress overrode Trump's veto of the Epstein Files Transparency Act II, 415-5 in the House and 98-1 in the Senate, opening a path for lawsuits over how the files were handled.",
+  "meta": "The Epstein veto override passed 415-5 and 98-1. See who voted no, what the new law lets lawmakers and survivors do, and how the Justice Department may respond.",
+  "img": "img/H_cap.webp",
+  "img_alt": "Epstein veto override news: the US Capitol at dusk",
+  "img_caption": "US Capitol at dusk by Martin Falbisoner, licensed CC BY-SA 3.0, via Wikimedia Commons."
+ }
+}
