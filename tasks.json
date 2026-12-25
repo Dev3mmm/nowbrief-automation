@@ -2003,5 +2003,50 @@
     "html": "<strong>Related:</strong> another security story in the region: the <a href=\"https://nowbrief.news/news/world/serbia-factory-explosion-death-toll-20/\">Serbia factory explosion</a> death toll reached 20 on Dec. 22."
    }
   ]
+ },
+ {
+  "when_published": 2515,
+  "add_to": [
+   {
+    "post": 2486,
+    "marker": "coinbase-hack-deposit-bug-christmas",
+    "html": "<strong>Related, Dec. 25, 2026:</strong> A separate crypto story: Coinbase says attackers took corporate funds through a deposit bug. See <a href=\"https://nowbrief.news/crypto/coinbase-hack-deposit-bug-christmas/\">the Coinbase hack explained</a>."
+   },
+   {
+    "post": 2489,
+    "marker": "coinbase-hack-deposit-bug-christmas",
+    "html": "<strong>Related, Dec. 25, 2026:</strong> On withdrawal security at exchanges, Coinbase confirmed a deposit-bug theft on Christmas Day. See <a href=\"https://nowbrief.news/crypto/coinbase-hack-deposit-bug-christmas/\">what is known so far</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2518,
+  "add_to": [
+   {
+    "post": 2397,
+    "marker": "japan-crypto-tax-jba-fy2027-requests",
+    "html": "<strong>Related, Dec. 25, 2026:</strong> In Japan, the industry asked for crypto tax changes on Dec. 25. See <a href=\"https://nowbrief.news/crypto/regulation/japan-crypto-tax-jba-fy2027-requests/\">the nine Japan crypto tax requests</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2521,
+  "add_to": [
+   {
+    "post": 2383,
+    "marker": "somali-refugees-judge-blocks-deportation",
+    "html": "<strong>Related, Dec. 25, 2026:</strong> A Boston judge paused the plan to deport Somali refugees on Dec. 23. See <a href=\"https://nowbrief.news/news/politics/somali-refugees-judge-blocks-deportation/\">what the stay does</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2524,
+  "add_to": [
+   {
+    "post": 2492,
+    "marker": "epstein-veto-override-congress-vote",
+    "html": "<strong>Related, Dec. 25, 2026:</strong> Congress also overrode Trump on the Epstein files bill, 415-5 and 98-1. See <a href=\"https://nowbrief.news/news/politics/epstein-veto-override-congress-vote/\">the veto override explained</a>."
+   }
+  ]
  }
 ]
