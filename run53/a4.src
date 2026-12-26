@@ -1,0 +1,46 @@
+- The South Korea data breach at the Korea Customs Service may have exposed the personal data of about 860,000 travelers, the agency said on Friday, Dec. 25.
+
+- The agency suspects an attack that used artificial intelligence, but has not said why. It has not named suspects or explained how the hackers got in.
+
+- Exposed fields include names, dates of birth and the first three characters of passport numbers. Customs says it never asks people to install apps or send money.
+
+The Korea Customs Service said on Dec. 25 that a suspected AI-powered hack of its traveler declaration website may have exposed data on about 860,000 people.
+
+## What the South Korea data breach exposed
+
+The site is the e-declaration system that lets arriving passengers declare goods online instead of filling in paper forms. According to [The Next Web](https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers), the data that may have leaked includes names, dates of birth, some customs declarations, the number of family members traveling together and whether the traveler was a crew member.
+
+Passport numbers were mostly hidden. Only the first three characters of each number were exposed, according to Digital Daily as cited by TNW. The records may stretch back about five years, since the site opened in 2021.
+
+## How the South Korea data breach was found
+
+The agency says fast, automated access from outside began around 5 p.m. on Dec. 22, and that it blocked the access right away. It held an emergency meeting on Dec. 24 and asked the national spy agency and the internet security agency KISA to inspect the system. The site's operator reported the leak to the privacy regulator, and notices went out to affected people on Friday.
+
+That is a three-day gap between detection and public disclosure. The 860,000 figure is an estimate, and the agency is still working out the real scale.
+
+## The AI question
+
+The agency calls the South Korea data breach a suspected AI-powered attack. It has not explained what led it to that view. Yonhap described it as a cyberattack involving artificial intelligence, and the Korea Herald said AI was believed to be involved.
+
+Fast, automated access is consistent with a script scraping a site, with or without AI. A suspicion is not a finding, and the agency has not said which tools it thinks were used.
+
+!img img/H_kr.webp | Passenger aircraft parked at gates of Incheon International Airport on a snowy morning | Incheon International Airport by Maksym Kozlenko, licensed CC BY-SA 4.0, via Wikimedia Commons.
+
+## A month of South Korea data breach cases
+
+The customs case is not the only South Korea data breach this month. On Dec. 13, hackers breached K-ETA, the visa-free travel authorization site, and about 12,000 foreign nationals may be affected, according to the Korea JoongAng Daily. The Justice Ministry said the same type of attack also hit a visa portal and a website for foreign residents. The customs agency has not said whether the incidents are linked.
+
+KISA figures cited by the Korea Herald show large South Korean companies reported 68 cyberattacks in the first 15 days of December, against seven a year earlier. NHN Cloud also disclosed this month that hackers had breached the national AI data center.
+
+Security firm CrowdStrike previously linked AI tools to a series of South Korean bank breaches. In October it said an attacker used a free tool called Artex alongside Claude Code. The customs agency has not tied its case to any of this.
+
+## What travelers should do after the data breach
+
+The main near-term risk is a scam. A traveler's name, birth date and declaration details are enough to make a fake customs message sound real. Digital Daily warned that scammers could pose as customs officials.
+
+The operator says customs never sends links asking people to install an app, enter personal details or transfer money, and advises against opening links in suspicious messages about duty payments. Anyone who gets a notice from the agency should treat the message itself with care and contact customs through its official website.
+
+The agency apologised to the public for the concern, but the open questions, how the attackers got in and whether the cases are linked, remain unanswered.
+
+## Sources
+- [Suspected AI hack of South Korea customs site may expose 860,000 travellers](https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers) (The Next Web, Dec. 26, 2026)

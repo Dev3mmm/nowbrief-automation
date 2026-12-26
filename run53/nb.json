@@ -1,0 +1,58 @@
+{
+ "1": {
+  "src": "a1.src",
+  "cat": 21,
+  "focus": "lido staking",
+  "slug": "lido-launchnodes-validator-exit",
+  "toc": true,
+  "title": "Lido staking: Launchnodes exits every validator after a compromise",
+  "seo": "Lido Staking: 5 Critical Facts on the Launchnodes Exit",
+  "dek": "Lido says Launchnodes is leaving the protocol after an infrastructure compromise, with 1,164 validators offline by one community count, and stETH holders need take no action.",
+  "meta": "Lido staking faces a 20-day validator reshuffle as Launchnodes exits after a compromise. See the offline ETH, loss estimates and who is expected to pay.",
+  "img": "img/H_lido.webp",
+  "img_alt": "Lido staking news: Bitcoin and Ethereum coins on a white surface",
+  "img_caption": "Bitcoin and Ethereum coins in a photo by Stock Catalog, licensed CC BY 2.0, via Wikimedia Commons."
+ },
+ "2": {
+  "src": "a2.src",
+  "cat": 3,
+  "focus": "strategy sells bitcoin",
+  "slug": "strategy-sells-bitcoin-strc-buyback",
+  "toc": true,
+  "title": "Strategy sells bitcoin? The Dec. 21 filing shows buybacks beat buying",
+  "seo": "Strategy Sells Bitcoin? 5 Critical Facts From the Filing",
+  "dek": "Strategy told the SEC it bought 1,500 BTC and sold none in the week to Dec. 20, but spent $328.3 million buying back its own STRC preferred stock.",
+  "meta": "Strategy sells bitcoin is the headline, but the Dec. 21 filing shows 1,500 BTC bought and none sold. See the 855,000 BTC position and the STRC buyback numbers.",
+  "img": "img/H_btc.webp",
+  "img_alt": "Strategy sells bitcoin news: a gold bitcoin coin on a trading chart screen",
+  "img_caption": "A bitcoin coin on a trading chart screen by Jorge Franganillo, licensed CC BY 2.0, via Wikimedia Commons."
+ },
+ "3": {
+  "src": "a3.src",
+  "cat": 8,
+  "focus": "strait of hormuz mines",
+  "slug": "hormuz-tankers-mines-irgc-centcom",
+  "toc": true,
+  "title": "Strait of Hormuz mines: Iran says two more tankers exploded on Christmas",
+  "seo": "Strait of Hormuz Mines: 5 Critical Facts on the Tanker Claims",
+  "dek": "Iran's Revolutionary Guard says two more tankers hit naval mines near Hormuz on Dec. 25, while US Central Command insists the recognized shipping lanes are clear of them.",
+  "meta": "Strait of Hormuz mines are blamed for two more tanker blasts, Iran says. See what the Guard claimed, what Central Command denies and what is still unverified.",
+  "img": "img/H_hz.webp",
+  "img_alt": "Strait of Hormuz mines news: four US Coast Guard cutters sailing in the strait",
+  "img_caption": "Four US Coast Guard Sentinel-class cutters in the Strait of Hormuz in August 2022, a U.S. Army photo in the public domain, via Wikimedia Commons."
+ },
+ "4": {
+  "src": "a4.src",
+  "cat": 11,
+  "focus": "south korea data breach",
+  "slug": "south-korea-customs-data-breach",
+  "toc": true,
+  "title": "South Korea data breach at customs may expose 860,000 travelers",
+  "seo": "South Korea Data Breach: 6 Essential Facts on the Customs Hack",
+  "dek": "Korea Customs Service says a suspected AI-powered attack on its traveler declaration site may have exposed names and birth dates of about 860,000 people, and warns of scam messages.",
+  "meta": "A South Korea data breach at customs may have exposed 860,000 travelers. See what data leaked, how the hack was found and the scam warning for passengers.",
+  "img": "img/H_kr.webp",
+  "img_alt": "South Korea data breach news: aircraft at Incheon International Airport",
+  "img_caption": "Incheon International Airport by Maksym Kozlenko, licensed CC BY-SA 4.0, via Wikimedia Commons."
+ }
+}

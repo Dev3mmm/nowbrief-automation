@@ -1,0 +1,47 @@
+- Lido staking took a hit on Dec. 25 when Launchnodes began exiting all of its Ethereum validators from the protocol after an infrastructure compromise.
+
+- A community post counts 1,164 validators holding 185,305 ETH that stopped attesting. Lido's own notice gives no total and says stETH holders need to do nothing.
+
+- Lido sees no sign that validator keys were accessed or that slashing risk has risen. The exit will take about 20 days.
+
+Lido said on Dec. 25 that one of its node operators, Launchnodes, is leaving the protocol after its infrastructure was compromised.
+
+## What Lido staking operators disclosed
+
+The notice sits on Lido's governance forum under the title [Launchnodes Precautionary Exits](https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340). It says Launchnodes took precautionary steps after an investigation found an "infrastructure compromise" touching its Ethereum validators. Launchnodes and Lido's Curated Module Committee are now exiting every Launchnodes validator in an orderly way, by consolidating them into other operators.
+
+Lido says there is no indication that validator keys were accessed and no evidence that slashing risk has gone up. It also says the affected validators are offline as part of containment. The post does not say what was compromised or how.
+
+## The numbers behind the Lido staking exit
+
+Lido does not give a validator count. A community member does. According to that post, 1,164 Launchnodes validators holding 185,305 ETH stopped attesting across two operator slots, number 30 in the first curated module and number 27 in the second. A third slot, number 28, kept going with 56 validators.
+
+The same community data puts the stop at about 01:14 to 01:20 UTC on Dec. 23, roughly two days before Lido went public. Lido has not confirmed that timeline. It has promised a post-mortem once the stake has been moved, and [Crypto Briefing](https://cryptobriefing.com/launchnodes-exits-ethereum-validators-lido/) carries the same account of the exit.
+
+Moving that much Lido staking weight is slow. Most of the exiting ETH will be consolidated into other operators in the second curated module, and the rest will come back to the protocol gradually through the normal withdrawal sweep. Lido puts the whole process at about 20 days because the consolidation queue is long.
+
+!img img/H_lido.webp | A Bitcoin coin and an Ethereum coin lying together on a white surface | Bitcoin and Ethereum coins in a photo by Stock Catalog, licensed CC BY 2.0, via Wikimedia Commons.
+
+## What offline validators cost Lido staking
+
+A validator that does not attest earns nothing and pays small penalties. For a single validator that is minor. For Lido staking as a whole, the question is scale. For more than a thousand it adds up.
+
+Community estimates, which Lido has not confirmed, put the loss at least 48 ETH on Dec. 25 and rising by about 19 ETH a day. By Dec. 26 the figure was at least 57 ETH, and it could reach 320 to 340 ETH if none of the validators restart. Lido says final missed rewards and penalties will be calculated after the incident closes.
+
+For the pool as a whole the effect looks small. Lido expects a minor, temporary dip in its reward rate of about 9 basis points against a 2.30% reference, compared with the 2.26% it currently observes. Execution-layer rewards may offset part of that.
+
+## Who pays for the Lido staking losses
+
+The forum thread asks the obvious question, whether Launchnodes will cover the losses. Lido says the node operator is expected to reimburse stakers once the final figure is known, following past precedent. Launchnodes reportedly made stakers whole after a February outage that affected 5,572 validators, though that detail comes from forum discussion and not from a fresh statement.
+
+Launchnodes joined Lido's operator set in July 2023, so this is a long-standing member leaving, not a new one being removed.
+
+## Questions still open
+
+The community also asked when the downtime was first noticed and when the compromise was identified. Lido said the post-mortem will cover it but did not answer. It has not said whether the offline validators could restart on other infrastructure, or what kind of access the attacker had.
+
+Holders of stETH do not need to act, according to Lido, and Lido staking rewards should keep flowing. The risk to Lido staking is not a loss of principal. It is how fast the exit finishes and whether the reimbursement arrives as promised.
+
+## Sources
+- [Launchnodes Precautionary Exits](https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340) (Lido governance forum, Dec. 25, 2026)
+- [Launchnodes exits Ethereum validators from Lido as a precaution](https://cryptobriefing.com/launchnodes-exits-ethereum-validators-lido/) (Crypto Briefing, Dec. 25, 2026)
