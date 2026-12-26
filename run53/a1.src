@@ -24,7 +24,7 @@ Moving that much Lido staking weight is slow. Most of the exiting ETH will be co
 
 ## What offline validators cost Lido staking
 
-A validator that does not attest earns nothing and pays small penalties. For a single validator that is minor. For Lido staking as a whole, the question is scale. For more than a thousand it adds up.
+A validator that does not attest earns nothing and pays small penalties. It also lands in a year when [Chainalysis counted $10 billion in crypto theft](https://nowbrief.news/crypto/chainalysis-crypto-theft-report-10-billion/). For a single validator the penalty is minor. For Lido staking as a whole, the question is scale. For more than a thousand it adds up.
 
 Community estimates, which Lido has not confirmed, put the loss at least 48 ETH on Dec. 25 and rising by about 19 ETH a day. By Dec. 26 the figure was at least 57 ETH, and it could reach 320 to 340 ETH if none of the validators restart. Lido says final missed rewards and penalties will be calculated after the incident closes.
 
