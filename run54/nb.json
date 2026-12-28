@@ -1,0 +1,58 @@
+{
+ "1": {
+  "src": "a1.src",
+  "cat": 3,
+  "focus": "mt gox bitcoin",
+  "slug": "mt-gox-bitcoin-moved-fresh-wallets",
+  "toc": true,
+  "title": "Mt Gox bitcoin: 34,358 BTC moves to fresh wallets after six months",
+  "seo": "Mt Gox Bitcoin: 5 Critical Facts on the $1.66B Move",
+  "dek": "Wallets tied to the collapsed Mt Gox exchange moved about 34,358 BTC to new addresses late Sunday, per Arkham data, but nobody has shown the coins were sold or sent to an outside party.",
+  "meta": "Mt Gox bitcoin worth $1.66 billion moved to fresh wallets after six months. See what Arkham data shows, what is unknown and the repayment deadline in 2027.",
+  "img": "img/H_mtgox.webp",
+  "img_alt": "Mt Gox bitcoin news: a golden bitcoin coin on a dark circuit-board background",
+  "img_caption": "A golden bitcoin illustration by Satheesh Sankaran, licensed CC BY-SA 2.0, via Wikimedia Commons."
+ },
+ "2": {
+  "src": "a2.src",
+  "cat": 3,
+  "focus": "bitcoin mining difficulty drop",
+  "slug": "bitcoin-mining-difficulty-drop-first-down-year",
+  "toc": true,
+  "title": "Bitcoin mining difficulty drop makes 2026 the first down year ever",
+  "seo": "Bitcoin Mining Difficulty Drop: 5 Critical Facts for 2026",
+  "dek": "Bitcoin's mining difficulty fell 5.94% to 126.67 trillion on Dec. 27, and 2026 is now set to be the first year on record in which it ended lower than it started.",
+  "meta": "The bitcoin mining difficulty drop of 5.94% leaves 2026 the first down year ever. See the 14 cuts, 17,021 BTC of miner sales and the hashprice squeeze.",
+  "img": "img/H_mining.webp",
+  "img_alt": "Bitcoin mining difficulty drop news: rows of mining machines with green lights",
+  "img_caption": "A bitcoin mining farm by Marko Ahtisaari, licensed CC BY 2.0, via Wikimedia Commons."
+ },
+ "3": {
+  "src": "a3.src",
+  "cat": 11,
+  "focus": "ai chip export bill",
+  "slug": "ai-chip-export-bill-trump-wont-sign",
+  "toc": true,
+  "title": "AI chip export bill: Trump will let it become law without his signature",
+  "seo": "AI Chip Export Bill: 5 Critical Facts on Trump's Reversal",
+  "dek": "President Trump said he will not sign the China AI chip export bill but will let it become law, three days after promising to sign it, and Beijing is weighing rare earth curbs in reply.",
+  "meta": "The AI chip export bill will become law without Trump's signature, he says. See what it requires, why Trump reversed and the rare earth threat from China.",
+  "img": "img/H_chip.webp",
+  "img_alt": "AI chip export bill news: a liquid-cooled GPU server blade",
+  "img_caption": "A GPU blade with glycol cooling by Steve Jurvetson, licensed CC BY 4.0, via Wikimedia Commons."
+ },
+ "4": {
+  "src": "a4.src",
+  "cat": 8,
+  "focus": "hezbollah chief killed",
+  "slug": "hezbollah-chief-killed-beirut-strike",
+  "toc": true,
+  "title": "Hezbollah chief killed: Israel strikes Bilal Abu Issa near Beirut",
+  "seo": "Hezbollah Chief Killed: 5 Essential Facts on Abu Issa",
+  "dek": "Israel killed Hezbollah chief of staff Bilal Abu Issa in a strike south of Beirut on Dec. 26, the first Beirut-area attack since June, and both sides confirmed his death.",
+  "meta": "Hezbollah chief killed in an Israeli strike near Beirut. See who Bilal Abu Issa was, what Israel says about the attack and what it means for the June truce.",
+  "img": "img/H_beirut.webp",
+  "img_alt": "Hezbollah chief killed news: view of Beirut with the Mount Lebanon hills behind it",
+  "img_caption": "Beirut with the Mount Lebanon hills behind it, photo by Vyacheslav Argenberg, licensed CC BY 4.0, via Wikimedia Commons."
+ }
+}
