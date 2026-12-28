@@ -2088,5 +2088,45 @@
     "html": "<strong>Related, Dec. 26, 2026:</strong> Another breach: South Korea's customs agency said on Dec. 25 that about 860,000 travelers' data may be exposed. See <a href=\"https://nowbrief.news/news/tech/south-korea-customs-data-breach/\">the customs breach explained</a>."
    }
   ]
+ },
+ {
+  "when_published": 2590,
+  "add_to": [
+   {
+    "post": 2486,
+    "marker": "mt-gox-bitcoin-moved-fresh-wallets",
+    "html": "<strong>Related, Dec. 28, 2026:</strong> Wallets tied to Mt Gox moved about 34,358 BTC to fresh addresses on Dec. 27 and 28. See <a href=\"https://nowbrief.news/crypto/mt-gox-bitcoin-moved-fresh-wallets/\">the Mt Gox transfer explained</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2593,
+  "add_to": [
+   {
+    "post": 2554,
+    "marker": "bitcoin-mining-difficulty-drop-first-down-year",
+    "html": "<strong>Related, Dec. 28, 2026:</strong> Bitcoin mining difficulty fell 5.94% on Dec. 27, making 2026 the first down year on record. See <a href=\"https://nowbrief.news/crypto/bitcoin-mining-difficulty-drop-first-down-year/\">the mining difficulty numbers</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2596,
+  "add_to": [
+   {
+    "post": 2492,
+    "marker": "ai-chip-export-bill-trump-wont-sign",
+    "html": "<strong>Related, Dec. 28, 2026:</strong> Trump says he will let the China chip export bill become law without his signature. See <a href=\"https://nowbrief.news/news/tech/ai-chip-export-bill-trump-wont-sign/\">what the bill requires</a>."
+   }
+  ]
+ },
+ {
+  "when_published": 2599,
+  "add_to": [
+   {
+    "post": 2557,
+    "marker": "hezbollah-chief-killed-beirut-strike",
+    "html": "<strong>Related, Dec. 28, 2026:</strong> Israel killed Hezbollah chief of staff Bilal Abu Issa in a strike near Beirut on Dec. 26. See <a href=\"https://nowbrief.news/news/world/hezbollah-chief-killed-beirut-strike/\">our report</a>."
+   }
+  ]
  }
 ]
