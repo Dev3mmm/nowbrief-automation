@@ -1,9 +1,10 @@
 {
  "1": {
+  "post_id": 2612,
   "src": "a1.src",
   "cat": 23,
   "focus": "russia crypto mining",
-  "slug": "russia-crypto-mining-law-criminal-penalties",
+  "slug": "russia-crypto-mining-crime-law",
   "toc": true,
   "title": "Russia crypto mining: Putin makes unregistered mining a crime",
   "seo": "Russia Crypto Mining: 5 Critical Facts on the New Crime Law",
@@ -14,11 +15,12 @@
   "img_caption": "Graphics cards in a mining rig, photo by Vysulo, licensed CC BY-SA 4.0, via Wikimedia Commons."
  },
  "2": {
+  "post_id": 2615,
   "src": "a2.src",
   "cat": 3,
   "focus": "bitmart",
   "slug": "bitmart-liquidators-assets-moved-without-approval",
-  "toc": false,
+  "toc": true,
   "title": "BitMart liquidators say assets moved out of wallets without approval",
   "seo": "BitMart News: 5 Critical Facts on the Unauthorized Transfers",
   "dek": "Court-appointed liquidators say substantial assets left BitMart wallets without their approval and that founder Sheldon Xia has not handed over keys, while customer withdrawals stay frozen.",
@@ -28,20 +30,22 @@
   "img_caption": "A George Town street in Grand Cayman by rh43, licensed CC BY 3.0, via Wikimedia Commons."
  },
  "3": {
+  "post_id": 2618,
   "src": "a3.src",
   "cat": 8,
-  "focus": "us strikes cuba",
-  "slug": "us-strikes-cuba-havana-shipyard-evidence",
+  "focus": "cuba war powers",
+  "slug": "cuba-war-powers-vote-trump-evidence",
   "toc": true,
-  "title": "US strikes Cuba: Trump hits a Havana shipyard, offers little proof",
-  "seo": "US Strikes Cuba: 5 Essential Facts on the Havana Attack",
-  "dek": "US strikes on Cuba hit a Havana naval shipyard on Dec. 28, and Trump admits no statement showed Cuba planned to attack, as the UN Security Council met in emergency session.",
-  "meta": "US strikes Cuba on Dec. 28 with F-35A jets. See what Trump said about evidence, how Cuba and the UN responded and why Congress wants a war powers vote.",
+  "title": "Cuba war powers: Democrats plan a vote as Trump offers little proof",
+  "seo": "Cuba War Powers: 5 Essential Facts After the Havana Strike",
+  "dek": "Democrats say they will push a Cuba war powers resolution when Congress convenes Jan. 3, while Trump admits no statement showed Cuba planned to attack and the UN Security Council met.",
+  "meta": "Cuba war powers vote looms after the Dec. 28 Havana strike. See what Trump said about evidence, how Cuba and the UN responded and what Democrats plan.",
   "img": "img/H_havana.webp",
-  "img_alt": "US strikes Cuba news: El Morro fortress and lighthouse at the mouth of Havana Bay",
+  "img_alt": "Cuba war powers news: El Morro fortress and lighthouse at the mouth of Havana Bay",
   "img_caption": "El Morro fortress at the mouth of Havana Bay, file photo by Elemaki, licensed CC BY 3.0, via Wikimedia Commons."
  },
  "4": {
+  "post_id": 2621,
   "src": "a4.src",
   "cat": 9,
   "focus": "supreme court homelessness",
