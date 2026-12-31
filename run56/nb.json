@@ -3,7 +3,7 @@
   "src": "a1.src",
   "cat": 23,
   "focus": "cftc stock perpetuals",
-  "slug": "cftc-stock-perpetuals-judge-stays-approvals",
+  "slug": "cftc-stock-perpetuals-court-stay",
   "toc": true,
   "title": "CFTC stock perpetuals: judge freezes approvals for Kalshi and Coinbase",
   "seo": "CFTC Stock Perpetuals: 5 Critical Facts on the Court Stay",
@@ -11,7 +11,8 @@
   "meta": "CFTC stock perpetuals are on hold after a Dec. 29 court stay. See why Judge Schofield calls them likely swaps, who sued and what happens to Kalshi and Coinbase.",
   "img": "img/H_court.webp",
   "img_alt": "CFTC stock perpetuals news: the Thurgood Marshall US Courthouse in Manhattan",
-  "img_caption": "The Thurgood Marshall US Courthouse in Manhattan, photo by TJ Bickerton, licensed CC BY-SA 4.0, via Wikimedia Commons."
+  "img_caption": "The Thurgood Marshall US Courthouse in Manhattan, photo by TJ Bickerton, licensed CC BY-SA 4.0, via Wikimedia Commons.",
+  "post_id": 2657
  },
  "2": {
   "src": "a2.src",
@@ -25,7 +26,8 @@
   "meta": "The Bittensor hack drained about 230,000 TAO on Dec. 30 and halted the chain. See the RISC Zero cause Steeves cites, what was recovered and his repay pledge.",
   "img": "img/H_crypto.webp",
   "img_alt": "Bittensor hack news: a pile of stylised Bitcoin coins used as a generic crypto image",
-  "img_caption": "Stylised Bitcoin coins, a generic file image by Stock Catalog, licensed CC BY 2.0, via Wikimedia Commons."
+  "img_caption": "Stylised Bitcoin coins, a generic file image by Stock Catalog, licensed CC BY 2.0, via Wikimedia Commons.",
+  "post_id": 2660
  },
  "3": {
   "src": "a3.src",
@@ -39,20 +41,22 @@
   "meta": "The Greece social media ban starts Jan. 1, 2027. See which apps are covered, how age checks work, who faces penalties and when the first progress report is due.",
   "img": "img/H_athens.webp",
   "img_alt": "Greece social media ban news: the Hellenic Parliament building in Athens at dusk",
-  "img_caption": "The Hellenic Parliament in Athens, photo by LBM1948, licensed CC BY-SA 4.0, via Wikimedia Commons."
+  "img_caption": "The Hellenic Parliament in Athens, photo by LBM1948, licensed CC BY-SA 4.0, via Wikimedia Commons.",
+  "post_id": 2663
  },
  "4": {
   "src": "a4.src",
   "cat": 9,
-  "focus": "trump vetoes bipartisan bills",
-  "slug": "trump-vetoes-bipartisan-bills-permitting-law",
+  "focus": "trump veto override",
+  "slug": "trump-veto-override-permitting-law",
   "toc": true,
-  "title": "Trump vetoes bipartisan bills, including permitting law fixes",
-  "seo": "Trump Vetoes Bipartisan Bills: 3 Critical Facts on the Fight",
+  "title": "Trump veto override: Congress has until Jan. 3 to reverse three vetoes",
+  "seo": "Trump Veto Override: 3 Critical Facts on the Jan. 3 Deadline",
   "dek": "Trump vetoed three bills on Dec. 30, including bipartisan fixes to the permitting law he signed on Dec. 3, leaving Congress until Jan. 3 to attempt an override that needs two-thirds of both chambers.",
-  "meta": "Trump vetoes bipartisan bills days before Democrats take control. See what the permitting fixes did, the two other vetoes and why an override looks hard.",
+  "meta": "A Trump veto override needs two-thirds of both chambers by Jan. 3. See what the permitting fixes did, the other two vetoes and why odds look poor.",
   "img": "img/H_wh.webp",
-  "img_alt": "Trump vetoes bipartisan bills news: the White House seen from the south lawn",
-  "img_caption": "The White House from the south lawn, photo by Pablordas, licensed CC BY-SA 4.0, via Wikimedia Commons."
+  "img_alt": "Trump veto override news: the White House seen from the south lawn",
+  "img_caption": "The White House from the south lawn, photo by Pablordas, licensed CC BY-SA 4.0, via Wikimedia Commons.",
+  "post_id": 2666
  }
 }
