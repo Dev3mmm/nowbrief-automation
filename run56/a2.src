@@ -1,0 +1,37 @@
+- The Bittensor hack on Dec. 30, 2026 drained about 230,000 TAO, estimated at $36 million to $39 million, and the network halted block production at block 9,833,943.
+
+- Co-founder Jacob Steeves blamed a flaw in RISC Zero, an outside proof system, and said 91,000 TAO (about $14.3 million) was recovered while 159,000 TAO (about $25 million) left the chain.
+
+- TAO fell 13.7% to $156.86 and Steeves said he is "personally committed to a path" to repay users in TAO over the coming weeks.
+
+The Bittensor hack hit the network's wallet layer on Dec. 30 and forced a chain halt, and the first full account comes from co-founder Jacob Steeves, who says the weak point sat in code Bittensor did not write.
+
+## What the Bittensor hack took
+
+Reports put the amount drained in the Bittensor hack at roughly 230,000 TAO. Cointelegraph prices that at about $39 million, while other outlets use $36 million, depending on the TAO price they pick. Arisk counts about 229,000 TAO across five accounts.
+
+Steeves, speaking to [Cointelegraph](https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack), split the total in two. He said 91,000 TAO, worth about $14.3 million, was secured and will go back to the affected wallets. The other 159,000 TAO, about $25 million, moved off the chain. Funds that crossed a bridge to other networks cannot be pulled back by the team.
+
+## The RISC Zero explanation
+
+Steeves pointed to "a recently discovered upstream vulnerability in RISC Zero," a zero-knowledge proof technology. RISC Zero had published an advisory on Dec. 15 that listed three critical flaws in zkVM version 3.1.0 and earlier. Developers say the bug was used against a post-quantum account migration feature.
+
+One detail stands out. Bittensor's runtime 604, released Dec. 29, [still pinned that affected version](https://wpnews.pro/news/bittensor-halted-after-a-36m-theft-the-library-fix-had-been-public-for-15-days), so a fix had been public for 15 days when the attack came. A full post-mortem has not been published, and the RISC Zero cause is Steeves' account, not an independent finding.
+
+## The halt, the exchanges and the price
+
+The Bittensor hack stopped block production at block 9,833,943. Upbit and Bithumb suspended TAO deposits and withdrawals, and one report says Coinbase froze TAO as well. A restart planned for earlier on Wednesday was pushed back to 5:30 p.m. UTC without an explanation.
+
+Developers switched off proof-based account migrations and removed six invalid entries, which lets owners sign with their original keys. [CryptoTicker said](https://cryptoticker.io/en/crypto-market-december-31-2026) it could not confirm that the network was stable again by Thursday morning, and told holders to check that their exchange had reopened TAO transfers before moving coins.
+
+!img img/H_crypto.webp | A pile of stylised Bitcoin coins | Stylised Bitcoin coins, a generic file image by Stock Catalog, licensed CC BY 2.0, via Wikimedia Commons.
+
+TAO traded at $156.86 at 3:20 p.m. UTC, down 13.7%. Wrapped TAO on Ethereum fell about 77%, because holders could not redeem it for real TAO while the mainnet sat halted. On Thursday TAO was around $154 on Coinbase and still slipping, per the CryptoTicker report.
+
+## Bittensor hack history: a repeat target
+
+This Bittensor hack is not the first time the chain has stopped. Bittensor stopped its chain in July 2024 after an attacker took more than 30,000 TAO from several wallets, a malicious package breach that Cointelegraph puts at $28 million. Chainalysis has reportedly linked the new attacker to a hit on SynFutures, and Arisk ties the Bittensor hack to 19 incidents across at least 12 blockchains.
+
+The wider damage tally for 2026 is already large. The [Chainalysis theft report](https://nowbrief.news/crypto/chainalysis-crypto-theft-report-10-billion/) from mid-December counted $10 billion stolen, and DefiLlama now says hack losses reached a record $9 billion this year.
+
+Steeves warned that advances in AI could make similar attacks more common, and said Bittensor has begun "engaging partners to add security in this realm." The refund pledge has no date yet beyond "the coming weeks," and that is the number holders will watch next.

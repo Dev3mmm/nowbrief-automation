@@ -1,0 +1,58 @@
+{
+ "1": {
+  "src": "a1.src",
+  "cat": 23,
+  "focus": "cftc stock perpetuals",
+  "slug": "cftc-stock-perpetuals-judge-stays-approvals",
+  "toc": true,
+  "title": "CFTC stock perpetuals: judge freezes approvals for Kalshi and Coinbase",
+  "seo": "CFTC Stock Perpetuals: 5 Critical Facts on the Court Stay",
+  "dek": "A Manhattan judge stayed the CFTC's approvals of single-stock perpetual futures on Dec. 29, finding they are likely swaps under SEC control, and the agency has seven days to comply.",
+  "meta": "CFTC stock perpetuals are on hold after a Dec. 29 court stay. See why Judge Schofield calls them likely swaps, who sued and what happens to Kalshi and Coinbase.",
+  "img": "img/H_court.webp",
+  "img_alt": "CFTC stock perpetuals news: the Thurgood Marshall US Courthouse in Manhattan",
+  "img_caption": "The Thurgood Marshall US Courthouse in Manhattan, photo by TJ Bickerton, licensed CC BY-SA 4.0, via Wikimedia Commons."
+ },
+ "2": {
+  "src": "a2.src",
+  "cat": 20,
+  "focus": "bittensor hack",
+  "slug": "bittensor-hack-tao-drained-risc-zero",
+  "toc": true,
+  "title": "Bittensor hack: 230,000 TAO drained and the chain halted",
+  "seo": "Bittensor Hack: 5 Critical Facts on the $39M TAO Drain",
+  "dek": "Bittensor halted its chain on Dec. 30 after attackers drained about 230,000 TAO, and co-founder Jacob Steeves blames a RISC Zero flaw and promises to repay users over the coming weeks.",
+  "meta": "The Bittensor hack drained about 230,000 TAO on Dec. 30 and halted the chain. See the RISC Zero cause Steeves cites, what was recovered and his repay pledge.",
+  "img": "img/H_crypto.webp",
+  "img_alt": "Bittensor hack news: a pile of stylised Bitcoin coins used as a generic crypto image",
+  "img_caption": "Stylised Bitcoin coins, a generic file image by Stock Catalog, licensed CC BY 2.0, via Wikimedia Commons."
+ },
+ "3": {
+  "src": "a3.src",
+  "cat": 11,
+  "focus": "greece social media ban",
+  "slug": "greece-social-media-ban-under-15-jan-1",
+  "toc": true,
+  "title": "Greece social media ban: under-15 accounts end on Jan. 1, 2027",
+  "seo": "Greece Social Media Ban: 5 Essential Facts for Jan. 1",
+  "dek": "Greece will enforce its social media ban for children under 15 from Jan. 1, with platforms responsible for age checks and Meta and TikTok pledging to remove underage accounts by the end of February.",
+  "meta": "The Greece social media ban starts Jan. 1, 2027. See which apps are covered, how age checks work, who faces penalties and when the first progress report is due.",
+  "img": "img/H_athens.webp",
+  "img_alt": "Greece social media ban news: the Hellenic Parliament building in Athens at dusk",
+  "img_caption": "The Hellenic Parliament in Athens, photo by LBM1948, licensed CC BY-SA 4.0, via Wikimedia Commons."
+ },
+ "4": {
+  "src": "a4.src",
+  "cat": 9,
+  "focus": "trump vetoes bipartisan bills",
+  "slug": "trump-vetoes-bipartisan-bills-permitting-law",
+  "toc": true,
+  "title": "Trump vetoes bipartisan bills, including permitting law fixes",
+  "seo": "Trump Vetoes Bipartisan Bills: 3 Critical Facts on the Fight",
+  "dek": "Trump vetoed three bills on Dec. 30, including bipartisan fixes to the permitting law he signed on Dec. 3, leaving Congress until Jan. 3 to attempt an override that needs two-thirds of both chambers.",
+  "meta": "Trump vetoes bipartisan bills days before Democrats take control. See what the permitting fixes did, the two other vetoes and why an override looks hard.",
+  "img": "img/H_wh.webp",
+  "img_alt": "Trump vetoes bipartisan bills news: the White House seen from the south lawn",
+  "img_caption": "The White House from the south lawn, photo by Pablordas, licensed CC BY-SA 4.0, via Wikimedia Commons."
+ }
+}

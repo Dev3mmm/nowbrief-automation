@@ -1,0 +1,37 @@
+- A federal judge in Manhattan stayed the CFTC's Nov. 3 approvals of single-stock perpetual futures on Dec. 29, 2026, which freezes the CFTC stock perpetuals that Kalshi, Bitnomial and Coinbase had listed.
+
+- Judge Lorna Schofield found the contracts are likely security-based swaps, a product Congress put under SEC control, and said the CFTC reversed its own past treatment of perpetuals "without explanation."
+
+- The CFTC has seven days to comply, the order stays in place until a final ruling, and reports say chairman Michael Selig will appeal.
+
+A court has stopped the CFTC stock perpetuals that three US venues began offering this month: Judge Lorna Schofield [stayed the agency's approvals](https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase) and barred it from letting the contracts take effect.
+
+## What the court stopped in stock perpetuals
+
+Stock perpetuals are leveraged bets on a single share that never expire. Traders hold them as long as they can fund the margin, and no shares ever change hands. The CFTC cleared Kalshi, Bitnomial and Coinbase Derivatives to list them on Nov. 3. Kalshi had more than 100 live by early December, Bitnomial launched on Dec. 7 and Coinbase on Dec. 15.
+
+The order names the agency and its chairman, Michael Selig, not the three exchanges. It does not say what happens to positions that are already open, and it does not ban perpetual futures on crypto assets.
+
+## Why a stock perp may be a swap
+
+The core of the ruling is a definition. A futures contract is a contract of sale for future delivery. A perpetual has no delivery date and no delivery duty, so Schofield wrote that it is likely not one. That points to a security-based swap, and since the 2008 crisis only the SEC regulates those.
+
+She also faulted the process. The CFTC had treated perpetual products as swaps before, then changed course without saying why. The judge added that the agency [acted unreasonably](https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase) given the risks, and cited retail investors, high leverage and gaps in market-wide surveillance.
+
+!img img/H_court.webp | The Thurgood Marshall US Courthouse in Manhattan | The Thurgood Marshall US Courthouse in Manhattan, photo by TJ Bickerton, licensed CC BY-SA 4.0, via Wikimedia Commons.
+
+## Who brought the case against the CFTC
+
+The Capital Markets Alliance Association asked for the stay. Its members include Cboe Global Markets and Citadel Securities, two firms that would compete with these venues for stock-linked trading. CME filed a brief in support, and CME had earlier argued in its own suit that perpetuals are legally swaps.
+
+## The size of the stock perp market
+
+The business was growing quickly. [FinanceFeeds reports](https://financefeeds.com/u-s-federal-court-stays-cftc-approvals-for-stock-perpetuals-on-kalshi-bitnomial-and-coinbase-derivatives/) that Kalshi did $10.75 billion in volume in November. Coinbase is also the exchange behind [the Christmas Day deposit bug theft](https://nowbrief.news/crypto/coinbase-hack-deposit-bug-christmas/), which it has since put at $87.5 million, so the ruling lands in a rough week for the company.
+
+Hyperliquid is not a party to the case. Its HYPE token traded near $65 on Dec. 30, down a little over 5%, according to [CryptoTicker](https://cryptoticker.io/en/crypto-market-december-30-2026/), although the report does not tie the drop to the ruling.
+
+## What happens next
+
+Coinbase, Kalshi and Bitnomial had not published a response in the reports reviewed. The deadline is seven days from the order, and outlets disagree on whether that falls on Jan. 3 or Jan. 5, 2027.
+
+An appeal would normally go to the Second Circuit. Until a merits ruling arrives, the CFTC stock perpetuals stay in limbo, and the SEC-or-CFTC question that this order raises is still open for every other perpetual product that trades in the US.
