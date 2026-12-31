@@ -2168,5 +2168,65 @@
         "html": "<strong>Related, Dec. 29, 2026:</strong> The administration asked the Supreme Court to pause a ruling on $4 billion in homelessness grants. See <a href=\"https://nowbrief.news/news/politics/supreme-court-homelessness-funding-hud-stay/\">the Supreme Court homelessness filing</a>."
       }
     ]
+  },
+  {
+    "when_published": 2657,
+    "add_to": [
+      {
+        "post": 2515,
+        "marker": "cftc-stock-perpetuals-court-stay",
+        "html": "<strong>Related, Dec. 31, 2026:</strong> A judge froze the CFTC approvals behind Coinbase's new stock perpetuals. See <a href=\"https://nowbrief.news/crypto/regulation/cftc-stock-perpetuals-court-stay/\">the CFTC stock perpetuals stay</a>."
+      },
+      {
+        "post": 2489,
+        "marker": "cftc-stock-perpetuals-court-stay",
+        "html": "<strong>Related, Dec. 31, 2026:</strong> A New York judge stayed CFTC approvals for single-stock perpetual futures. See <a href=\"https://nowbrief.news/crypto/regulation/cftc-stock-perpetuals-court-stay/\">the stock perpetuals ruling</a>."
+      }
+    ]
+  },
+  {
+    "when_published": 2660,
+    "add_to": [
+      {
+        "post": 2350,
+        "marker": "bittensor-hack-tao-drained-risc-zero",
+        "html": "<strong>Related, Dec. 31, 2026:</strong> Bittensor halted its chain after about 230,000 TAO was drained. See <a href=\"https://nowbrief.news/crypto/altcoins/bittensor-hack-tao-drained-risc-zero/\">the Bittensor hack</a>."
+      },
+      {
+        "post": 2551,
+        "marker": "bittensor-hack-tao-drained-risc-zero",
+        "html": "<strong>Related, Dec. 31, 2026:</strong> Another network halt: Bittensor froze block production after a wallet-layer exploit. See <a href=\"https://nowbrief.news/crypto/altcoins/bittensor-hack-tao-drained-risc-zero/\">the Bittensor hack report</a>."
+      }
+    ]
+  },
+  {
+    "when_published": 2663,
+    "add_to": [
+      {
+        "post": 2560,
+        "marker": "greece-social-media-ban-under-15-jan-1",
+        "html": "<strong>Related, Dec. 31, 2026:</strong> Greece starts enforcing its under-15 social media ban on Jan. 1, with age tokens meant to limit data sharing. See <a href=\"https://nowbrief.news/news/tech/greece-social-media-ban-under-15-jan-1/\">the Greece social media ban</a>."
+      },
+      {
+        "post": 2596,
+        "marker": "greece-social-media-ban-under-15-jan-1",
+        "html": "<strong>Related, Dec. 31, 2026:</strong> Greece's under-15 social media ban begins Jan. 1, 2027. See <a href=\"https://nowbrief.news/news/tech/greece-social-media-ban-under-15-jan-1/\">how the Greek ban works</a>."
+      }
+    ]
+  },
+  {
+    "when_published": 2666,
+    "add_to": [
+      {
+        "post": 2596,
+        "marker": "trump-veto-override-permitting-law",
+        "html": "<strong>Related, Dec. 31, 2026:</strong> Trump vetoed the permitting law fixes on Dec. 30 after letting another bill become law unsigned. See <a href=\"https://nowbrief.news/news/politics/trump-veto-override-permitting-law/\">the Trump veto override fight</a>."
+      },
+      {
+        "post": 2607,
+        "marker": "trump-veto-override-permitting-law",
+        "html": "<strong>Related, Dec. 31, 2026:</strong> Trump vetoed three bills on Dec. 30, with an override deadline of Jan. 3. See <a href=\"https://nowbrief.news/news/politics/trump-veto-override-permitting-law/\">the veto override deadline</a>."
+      }
+    ]
   }
 ]
