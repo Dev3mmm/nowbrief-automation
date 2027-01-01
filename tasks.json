@@ -2228,5 +2228,45 @@
         "html": "<strong>Related, Dec. 31, 2026:</strong> Trump vetoed three bills on Dec. 30, with an override deadline of Jan. 3. See <a href=\"https://nowbrief.news/news/politics/trump-veto-override-permitting-law/\">the veto override deadline</a>."
       }
     ]
+  },
+  {
+    "when_published": 2685,
+    "add_to": [
+      {
+        "post": 2660,
+        "marker": "crypto-hacks-2026-record-losses",
+        "html": "<strong>Related, Jan. 1, 2027:</strong> The Bittensor attack is one of many in a record year, with Sentora counting $8.93 billion stolen in 2026. See <a href=\"https://nowbrief.news/crypto/crypto-hacks-2026-record-losses/\">the crypto hacks 2026 totals</a>."
+      }
+    ]
+  },
+  {
+    "when_published": 2688,
+    "add_to": [
+      {
+        "post": 2551,
+        "marker": "lido-stvaults-wind-down-izar",
+        "html": "<strong>Related, Jan. 1, 2027:</strong> Lido contributors proposed on Dec. 30 to wind down stVaults before Ethereum's post-quantum fork. See <a href=\"https://nowbrief.news/crypto/defi/lido-stvaults-wind-down-izar/\">the Lido stVaults shutdown plan</a>."
+      }
+    ]
+  },
+  {
+    "when_published": 2691,
+    "add_to": [
+      {
+        "post": 2621,
+        "marker": "medicaid-work-requirements-jan-1",
+        "html": "<strong>Related, Jan. 1, 2027:</strong> Medicaid work requirements begin Jan. 1 in 43 states and D.C., with 31 states delaying enforcement. See <a href=\"https://nowbrief.news/news/politics/medicaid-work-requirements-jan-1/\">how the Medicaid work rule starts</a>."
+      }
+    ]
+  },
+  {
+    "when_published": 2694,
+    "add_to": [
+      {
+        "post": 2691,
+        "marker": "minimum-wage-2027-16-states",
+        "html": "<strong>Related, Jan. 1, 2027:</strong> Sixteen states also raise their minimum wage on Jan. 1. See <a href=\"https://nowbrief.news/finance/economy/minimum-wage-2027-16-states/\">the minimum wage 2027 rates</a>."
+      }
+    ]
   }
 ]
