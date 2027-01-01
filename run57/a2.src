@@ -1,0 +1,41 @@
+- Lido contributors proposed on Dec. 30 to wind down Lido stVaults, the vault product in Lido V3, because Ethereum's post-quantum fork, Izar, will exit every validator that has not registered a new key.
+
+- Node operators are asked to request exits for all stVaults validators by Jan. 6, 2027, and the DAO vote that would make the shutdown binding starts on Jan. 4.
+
+- The DAO has not approved the plan, and the Izar date that the timeline rests on, Jan. 31, is not confirmed.
+
+Lido stVaults face a shutdown, according to a Lido forum proposal, before they have had much of a life, and the trigger is not a hack or a market event but a key-format change in Ethereum itself.
+
+!img img/H_eth.webp | An Ethereum logo on a grey background | The Ethereum logo as a generic file image, Wikimedia Commons (Stanley Osorio, CC BY 2.0).
+
+## Why Lido stVaults cannot be kept
+
+The argument in the Wind Down stVaults post is short. Izar, the planned Ethereum fork, moves validators from BLS signatures to post-quantum leanXMSS keys, and each validator must register its new key from its withdrawal address before the fork. stVaults do not support that step. Adding it would take new contracts, audits and a DAO vote, and the proposal says there is too little time.
+
+The [Lido forum post](https://research.lido.fi/t/wind-down-stvaults/12360) adds two practical reasons. The vaults hold little stake, and long validator entry queues have made many DeFi products built on them unprofitable. Its plainest line is also its most important: "Izar will exit every validator without a registered leanXMSS key."
+
+The post counts 24 connected vaults as of block 26,747,698 on Dec. 31. They hold 26 active validators with about 7,651 ETH, and two more validators are already in the exit queue. About 5,655 stETH has been minted against the vaults.
+
+That debt is concentrated. One vault, with an address starting 0xd402 and ending f711, carries 5,452 stETH, or 96% of the total, and has four validators with no exit epoch set yet. A forum user asked whether that vault's owner and its operator have agreed an exit timeline, and the thread does not show an answer.
+
+## A calendar for Lido stVaults operators
+
+The dates are tight, so they matter more than the rationale.
+
+Seven Easy Track motions, Lido's fast-path votes, started on Dec. 31 and can take effect from Jan. 3. They would set minting limits to zero, stopping any vault from issuing new stETH, and stop Lido fees from accruing. Four vaults with significant debt would be jailed, though owners can still repay, exit and withdraw unlocked ETH.
+
+The DAO vote opens on Jan. 4. Operators are told to request exits by Jan. 6, or earlier if the exit queue grows, because the estimate of about 21 days between an accepted request and withdrawable funds came from a Dec. 30 queue reading. Around Jan. 10 contributors and the stVaults Committee decide whether forced exits are needed, and Jan. 13 is the earliest the vote can take effect.
+
+## The quantum deadline is not fixed
+
+The whole schedule for Lido stVaults assumes Izar arrives on Jan. 31. The [official Ethereum post-quantum roadmap](https://pq.ethereum.org/plan/) does not give a date, and describes the activation as open with a target in the first or second quarter of 2027. The same roadmap says validators that have not registered leanXMSS keys will be exited at Izar.
+
+An exit is not the same as a loss. The Lido post says locked ETH comes back after a withdrawal delay. It first estimated mid-February to mid-April, a 73-day lock, then revised that to about Feb. 9 after a spec change cut the delay to roughly nine days.
+
+## What vault owners are told to do
+
+Owners are asked to contact their operator today, trigger a full exit themselves if no exit epoch appears around Jan. 2, repay their stETH and disconnect once debt is zero. Users of DeFi wrappers should withdraw now and unwind any strategy position first.
+
+The [parent plan on staking and the path to a post-quantum 2027](https://research.lido.fi/t/lido-staking-and-the-path-to-a-post-quantum-2027/12359) goes further than stVaults. It asks Simple DVT Super Clusters to exit voluntarily and says Curated operators who miss the hardware-protected signing requirement would be offboarded by the end of January.
+
+Whether token holders accept a full shutdown of Lido stVaults, or keep a narrower version alive, will show up in the vote that opens on Jan. 4.

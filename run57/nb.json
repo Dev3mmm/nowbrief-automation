@@ -1,0 +1,58 @@
+{
+ "1": {
+  "src": "a1.src",
+  "cat": 3,
+  "focus": "crypto hacks 2026",
+  "slug": "crypto-hacks-2026-record-losses",
+  "toc": true,
+  "title": "Crypto hacks 2026: $8.93 billion stolen, $6.36 billion from Binance alone",
+  "seo": "Crypto Hacks 2026: 5 Critical Facts on the $8.93B Record",
+  "dek": "Sentora counts $8.93 billion stolen across 426 incidents this year, and the Oct. 29 Binance theft alone accounts for about 71%, while small code exploits hit a record count.",
+  "meta": "Crypto hacks 2026 hit a record $8.93 billion across 426 incidents. See how Binance made up 71%, what TRM says about North Korea and why small attacks grew.",
+  "img": "img/H_cyber.webp",
+  "img_alt": "Crypto hacks 2026 news: a person typing on a laptop that shows a data-theft message",
+  "img_caption": "A laptop showing a data-theft joke screen, file image by ITSveronica, licensed CC BY-SA 4.0, via Wikimedia Commons."
+ },
+ "2": {
+  "src": "a2.src",
+  "cat": 21,
+  "focus": "lido stvaults",
+  "slug": "lido-stvaults-wind-down-izar",
+  "toc": true,
+  "title": "Lido stVaults shutdown: operators asked to exit validators by Jan. 6",
+  "seo": "Lido stVaults: 5 Critical Facts on the Jan. 6 Exit Deadline",
+  "dek": "Lido contributors proposed winding down stVaults on Dec. 30 because Ethereum's post-quantum fork will exit unregistered validators, and operators are asked to request exits by Jan. 6.",
+  "meta": "Lido stVaults may shut down before Ethereum's Izar fork. See the Jan. 4 vote, the Jan. 6 exit deadline, the 24 vaults affected and what is unconfirmed.",
+  "img": "img/H_eth.webp",
+  "img_alt": "Lido stVaults news: the Ethereum logo on a grey background",
+  "img_caption": "The Ethereum logo as a generic file image, Wikimedia Commons (Stanley Osorio, CC BY 2.0)."
+ },
+ "3": {
+  "src": "a3.src",
+  "cat": 9,
+  "focus": "medicaid work requirements",
+  "slug": "medicaid-work-requirements-jan-1",
+  "toc": true,
+  "title": "Medicaid work requirements start Jan. 1, but 31 states delay enforcement",
+  "seo": "Medicaid Work Requirements: 5 Critical Facts for Jan. 1",
+  "dek": "Adults 19 to 64 in the Medicaid expansion group must show 80 hours a month of work or study from Jan. 1, but 31 states chose a delay and 12 begin enforcing right away.",
+  "meta": "Medicaid work requirements begin Jan. 1, 2027. See who must meet the 80-hour rule, which 12 states enforce now, why 31 delay to June 30 and the court fight.",
+  "img": "img/H_hosp.webp",
+  "img_alt": "Medicaid work requirements news: a hospital building under a blue sky",
+  "img_caption": "A hospital building used as a generic file image, photo by Billcitro, licensed CC BY-SA 4.0, via Wikimedia Commons."
+ },
+ "4": {
+  "src": "a4.src",
+  "cat": 17,
+  "focus": "minimum wage 2027",
+  "slug": "minimum-wage-2027-16-states",
+  "toc": true,
+  "title": "Minimum wage 2027: 16 states raise pay on Jan. 1 for 6.6 million workers",
+  "seo": "Minimum Wage 2027: 5 Essential Facts on the 16 State Raises",
+  "dek": "Sixteen states raise their minimum wage on Jan. 1, led by Washington's $17.73, while Missouri and New York skip an expected raise and the federal floor stays at $7.25.",
+  "meta": "The minimum wage 2027 round lifts pay in 16 states on Jan. 1. See the rates from Washington's $17.73 to Montana's $11.20, EPI's estimate and who is left out.",
+  "img": "img/H_wage.webp",
+  "img_alt": "Minimum wage 2027 news: a speaker at a podium with a Raise the Wage sign",
+  "img_caption": "A Raise the Wage event in 2014, photo by the US Department of Labor, public domain."
+ }
+}

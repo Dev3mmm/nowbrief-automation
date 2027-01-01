@@ -1,0 +1,41 @@
+- Crypto hacks 2026 reached a record $8.93 billion across 426 incidents, according to Sentora's year-end review, and the $6.36 billion Binance theft on Oct. 29 made up about 71% of it.
+
+- Without Binance, losses were $2.57 billion, below the $2.72 billion of 2025, even though the number of attacks nearly doubled the previous record of 217.
+
+- TRM Labs puts the year at nearly $9 billion, attributes the Binance theft to North Korea's TraderTraitor unit, and says the speed at which stolen funds move is growing "exponentially."
+
+Crypto hacks 2026 ended as the worst year on record by dollars, but one attack explains almost all of it, and the rest of the story is a surge in small, cheap exploits.
+
+## One theft behind most crypto hack losses
+
+Sentora, a DeFi risk firm, [counted 426 incidents](https://crypto.news/crypto-hacks-2026-losses-8-93-billion/) and $8.93 billion stolen. Its separate [incident report](https://sentora.com/market-events/market-incident-report-binance-hot-wallet-exploit) says an attacker drained about $6.36 billion from Binance hot wallets on ten chains on Oct. 29, starting at 20:05 UTC. Binance itself put the affected assets near $6.34 billion, and Elliptic estimated $6.43 billion.
+
+Strip that one event out and 2026 looks less dramatic in dollars. Losses fall to $2.57 billion, against $2.72 billion across 148 incidents in 2025.
+
+## The number of hacks kept climbing
+
+The count is where 2026 broke records. The previous high was 217 incidents in a year, and Sentora says monthly attacks rose from 17 in the first quarter to 41 between April and November. Smart contract code errors went from 98 incidents last year to 279, nearly two-thirds of all hacks.
+
+Sentora ties part of that rise to AI tools that are better at finding flaws, including in older code that had been reviewed. It cites Anthropic research that put the average cost of one AI agent exploit attempt at $1.22. The firm also adds a caveat that matters: AI "explains the number of attacks better than the amount stolen," and investigators rarely have proof that a given attack used it.
+
+## Three other tallies, three totals
+
+The totals are not identical, because each tracker counts differently. DefiLlama showed $9.047 billion across 466 incidents as of Dec. 30. TRM Labs says nearly $9 billion, up 210% from 2025. Chainalysis, whose earlier estimate NOWBRIEF covered in [its crypto theft report](https://nowbrief.news/crypto/chainalysis-crypto-theft-report-10-billion/), goes above $10 billion because it includes attacks on personal wallets.
+
+!img img/H_cyber.webp | A person typing on a laptop that shows a message about data | A laptop showing a data-theft joke screen, file image by ITSveronica, licensed CC BY-SA 4.0, via Wikimedia Commons.
+
+## How the Binance money moved
+
+The response to the biggest of the crypto hacks 2026 was fast but incomplete, and TRM's own [year-end analysis](https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen) gives the fastest account of the response. Tether froze $971 million at 9:01 p.m. UTC, and Circle froze $823 million three minutes later. By 12:30 a.m. UTC nearly $2.7 billion, about 42%, was frozen. The attacker still held about $2.4 billion in ETH and BTC that no issuer could freeze.
+
+TRM says the attacker held 50 approvals signed with Binance's credentials, and that most funds left the wallets within about 20 minutes.
+
+## North Korea's share keeps growing
+
+TRM attributes $7.41 billion of 2026 losses to North Korea, or 83% of hacking proceeds, against $1.82 billion and 63% in 2025. Excluding Binance, it still counts about $1.05 billion, or 40% of the remaining losses. Its running total since 2017 is about $12.8 billion.
+
+## Small hacks got smaller
+
+The median loss per incident fell from $640,000 to $125,000 in TRM's data. Hacks of $100 million or more still produced 87% of the value, up from 67% in 2025. Stolen private keys and seed phrases were about 70% of infrastructure incidents.
+
+Whether 2027 brings another single theft on this scale is the open question. TRM lists whether small code exploits keep rising as one of its open questions for the year, and Sentora's count shows they were the fastest-growing part of 2026.
