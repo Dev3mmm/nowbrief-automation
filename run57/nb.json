@@ -11,7 +11,8 @@
   "meta": "Crypto hacks 2026 hit a record $8.93 billion across 426 incidents. See how Binance made up 71%, what TRM says about North Korea and why small attacks grew.",
   "img": "img/H_cyber.webp",
   "img_alt": "Crypto hacks 2026 news: a person typing on a laptop that shows a data-theft message",
-  "img_caption": "A laptop showing a data-theft joke screen, file image by ITSveronica, licensed CC BY-SA 4.0, via Wikimedia Commons."
+  "img_caption": "A laptop showing a data-theft joke screen, file image by ITSveronica, licensed CC BY-SA 4.0, via Wikimedia Commons.",
+  "post_id": 2685
  },
  "2": {
   "src": "a2.src",
@@ -25,7 +26,8 @@
   "meta": "Lido stVaults may shut down before Ethereum's Izar fork. See the Jan. 4 vote, the Jan. 6 exit deadline, the 24 vaults affected and what is unconfirmed.",
   "img": "img/H_eth.webp",
   "img_alt": "Lido stVaults news: the Ethereum logo on a grey background",
-  "img_caption": "The Ethereum logo as a generic file image, Wikimedia Commons (Stanley Osorio, CC BY 2.0)."
+  "img_caption": "The Ethereum logo as a generic file image, Wikimedia Commons (Stanley Osorio, CC BY 2.0).",
+  "post_id": 2688
  },
  "3": {
   "src": "a3.src",
@@ -39,7 +41,8 @@
   "meta": "Medicaid work requirements begin Jan. 1, 2027. See who must meet the 80-hour rule, which 12 states enforce now, why 31 delay to June 30 and the court fight.",
   "img": "img/H_hosp.webp",
   "img_alt": "Medicaid work requirements news: a hospital building under a blue sky",
-  "img_caption": "A hospital building used as a generic file image, photo by Billcitro, licensed CC BY-SA 4.0, via Wikimedia Commons."
+  "img_caption": "A hospital building used as a generic file image, photo by Billcitro, licensed CC BY-SA 4.0, via Wikimedia Commons.",
+  "post_id": 2691
  },
  "4": {
   "src": "a4.src",
@@ -53,6 +56,7 @@
   "meta": "The minimum wage 2027 round lifts pay in 16 states on Jan. 1. See the rates from Washington's $17.73 to Montana's $11.20, EPI's estimate and who is left out.",
   "img": "img/H_wage.webp",
   "img_alt": "Minimum wage 2027 news: a speaker at a podium with a Raise the Wage sign",
-  "img_caption": "A Raise the Wage event in 2014, photo by the US Department of Labor, public domain."
+  "img_caption": "A Raise the Wage event in 2014, photo by the US Department of Labor, public domain.",
+  "post_id": 2694
  }
 }

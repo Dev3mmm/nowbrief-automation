@@ -34,7 +34,7 @@ An exit is not the same as a loss. The Lido post says locked ETH comes back afte
 
 ## What vault owners are told to do
 
-Owners are asked to contact their operator today, trigger a full exit themselves if no exit epoch appears around Jan. 2, repay their stETH and disconnect once debt is zero. Users of DeFi wrappers should withdraw now and unwind any strategy position first.
+Lido has dealt with a validator problem before, when [Launchnodes exited every validator after a compromise](https://nowbrief.news/crypto/defi/lido-staking-launchnodes-exit/), but this wind-down is a planned change, not an emergency. Owners are asked to contact their operator today, trigger a full exit themselves if no exit epoch appears around Jan. 2, repay their stETH and disconnect once debt is zero. Users of DeFi wrappers should withdraw now and unwind any strategy position first.
 
 The [parent plan on staking and the path to a post-quantum 2027](https://research.lido.fi/t/lido-staking-and-the-path-to-a-post-quantum-2027/12359) goes further than stVaults. It asks Simple DVT Super Clusters to exit voluntarily and says Curated operators who miss the hardware-protected signing requirement would be offboarded by the end of January.
 
