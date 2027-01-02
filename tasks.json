@@ -2268,5 +2268,65 @@
         "html": "<strong>Related, Jan. 1, 2027:</strong> Sixteen states also raise their minimum wage on Jan. 1. See <a href=\"https://nowbrief.news/finance/economy/minimum-wage-2027-16-states/\">the minimum wage 2027 rates</a>."
       }
     ]
+  },
+  {
+    "when_published": 2716,
+    "add_to": [
+      {
+        "post": 2685,
+        "marker": "relay-protocol-exploit-solver-funds",
+        "html": "<strong>Related, Jan. 2, 2027:</strong> Relay paused every chain after a suspected $10.9 million exploit on Jan. 1. See <a href=\"https://nowbrief.news/crypto/defi/relay-protocol-exploit-solver-funds/\">the Relay protocol exploit</a>."
+      },
+      {
+        "post": 2515,
+        "marker": "relay-protocol-exploit-solver-funds",
+        "html": "<strong>Related, Jan. 2, 2027:</strong> Another holiday-week incident: Relay halted swaps after an exploit on Jan. 1. See <a href=\"https://nowbrief.news/crypto/defi/relay-protocol-exploit-solver-funds/\">the Relay protocol exploit</a>."
+      }
+    ]
+  },
+  {
+    "when_published": 2719,
+    "add_to": [
+      {
+        "post": 2685,
+        "marker": "alby-hub-breach-cloud-wallets",
+        "html": "<strong>Related, Jan. 2, 2027:</strong> Alby confirmed on Jan. 2 that attackers drained funds from hosted wallets. See <a href=\"https://nowbrief.news/crypto/alby-hub-breach-cloud-wallets/\">the Alby Hub breach</a>."
+      },
+      {
+        "post": 2716,
+        "marker": "alby-hub-breach-cloud-wallets",
+        "html": "<strong>Related, Jan. 2, 2027:</strong> Alby's hosted Lightning wallets were also breached this week. See <a href=\"https://nowbrief.news/crypto/alby-hub-breach-cloud-wallets/\">the Alby Hub breach</a>."
+      }
+    ]
+  },
+  {
+    "when_published": 2722,
+    "add_to": [
+      {
+        "post": 2618,
+        "marker": "trump-iran-strikes-total-victory",
+        "html": "<strong>Related, Jan. 2, 2027:</strong> Trump said on Jan. 2 that strikes on Iran will continue until total victory. See <a href=\"https://nowbrief.news/news/world/trump-iran-strikes-total-victory/\">the Trump Iran strikes and the total victory vow</a>."
+      },
+      {
+        "post": 2557,
+        "marker": "trump-iran-strikes-total-victory",
+        "html": "<strong>Related, Jan. 2, 2027:</strong> US and Israeli strikes on Iran resumed on Jan. 1. See <a href=\"https://nowbrief.news/news/world/trump-iran-strikes-total-victory/\">the Trump Iran strikes and the total victory vow</a>."
+      },
+      {
+        "post": 2579,
+        "marker": "trump-iran-strikes-total-victory",
+        "html": "<strong>Related, Jan. 2, 2027:</strong> The Iran strikes resumed on Jan. 1 while the Cuba dispute continued. See <a href=\"https://nowbrief.news/news/world/trump-iran-strikes-total-victory/\">the Trump Iran strikes and the total victory vow</a>."
+      }
+    ]
+  },
+  {
+    "when_published": 2725,
+    "add_to": [
+      {
+        "post": 2521,
+        "marker": "brendan-dassey-commutation-evers",
+        "html": "<strong>Related, Jan. 2, 2027:</strong> Gov. Tony Evers commuted Brendan Dassey's life sentence on Jan. 1. See <a href=\"https://nowbrief.news/news/politics/brendan-dassey-commutation-evers/\">the Brendan Dassey commutation</a>."
+      }
+    ]
   }
 ]
