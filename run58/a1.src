@@ -1,0 +1,45 @@
+- The Relay protocol exploit on Jan. 1 took an estimated $10.9 million to $12 million, and Relay says most of it was solver capital used to complete swaps, not user funds.
+
+- Relay paused every supported chain, has restored most of them, and says a detailed post-mortem will follow, but the way the money left is still unexplained.
+
+- Binance Wallet suspended its Relay route and told users to revoke approvals, while Relay says users do not need to.
+
+The Relay protocol exploit began as a New Year's Day alert from an on-chain investigator and ended the day with a paused network, two opposing instructions on approvals and no stated cause.
+
+## What the Relay alert said
+
+The alert came on New Year's Day, a holiday when many teams run thin. Relay is a cross-chain protocol, which means it moves tokens between blockchains for wallets and apps.
+
+At 08:25 UTC, ZachXBT told his Telegram followers that Relay [appeared to have been exploited for about $10.9 million](https://hol.org/blog/relay-protocol-exploit-all-chain-halt) on EVM chains about an hour earlier. Relay then paused services across its supported chains. Its status page called the event an incident and gave no cause.
+
+A later estimate from Relay was higher. According to [BitKE's report](https://bitcoinke.io/2027/01/relay-first-major-crypto-hack-of-2027/), the protocol put its loss near $12 million, and said most of that was solver capital.
+
+## Solver money inside the Relay protocol
+
+Relay moves tokens between blockchains by using solvers. A solver pays the requested asset on the destination chain from its own funds, then gets repaid through the protocol. That makes solver capital a pool of working money that sits in wallets all the time, which is why it matters that Relay says this pool took most of the damage.
+
+Revoke.cash said the attacker took funds directly from Relay's Depository contract and from the solver wallet across at least 17 chains. BeInCrypto tracked about $9 million leaving the solver wallet and another $1 million leaving the Depository, according to the [Unchained report on the restart](https://unchainedcrypto.com/relay-starts-restoring-cross-chain-swaps-in-stages-after-new-years-day-shutdown/).
+
+## A July warning, closed in August
+
+BitKE also reports that in July 2026 a security researcher warned that a single key controlled cross-chain withdrawals and that funds could be drained if it were compromised. In August Relay closed the report, calling the setup a documented trust assumption and saying the role could be held by several signers.
+
+Nothing published so far links that warning to the Relay protocol exploit. Relay says it has identified the cause but has not disclosed it, so the connection is neither confirmed nor ruled out.
+
+## Approvals: two different messages
+
+Binance Wallet suspended its Relay-powered cross-chain route and blacklisted the affected contracts, which stops users from granting new approvals to them. It said it found no losses among users of its cross-chain bridge service, and it advised users to revoke approvals as a precaution.
+
+Relay said the opposite on one point. Swaps and transfers completed before the pause were not affected, it said, and users do not need to revoke wallet approvals. A user who wants the cautious route can revoke approvals at no loss of funds, but nothing published shows that approvals were the attack path.
+
+## Relay restarts in stages
+
+Relay said it is bringing cross-chain service back in stages. Users of the deposit-address feature should not send funds to existing addresses, because they will need new ones when that feature returns. Most chains are live again, according to BitKE, but it does not say which ones stayed down.
+
+!img img/H_relay.webp | A laptop showing a digital lock | A purple bitcoin network graphic used as a generic file image, by Davidstankiewicz, licensed CC BY-SA 4.0, via Wikimedia Commons. It does not show Relay systems.
+
+## How it fits the year
+
+This loss is small beside the $8.93 billion in 2026 losses that Sentora counted, and far smaller than the $6.36 billion Binance theft in October. It is also a reminder of the pattern in NOWBRIEF's earlier look at [the Chainalysis crypto theft report](https://nowbrief.news/crypto/chainalysis-crypto-theft-report-10-billion/), where a few large incidents dominate the dollar total while many mid-sized ones keep arriving.
+
+What is still unknown is the core of the story: the attacker, the exact chains and the method. Relay's promised post-mortem is the document that should settle whether the Relay protocol exploit came from a key, a contract flaw or something else.

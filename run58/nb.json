@@ -1,0 +1,58 @@
+{
+ "1": {
+  "src": "a1.src",
+  "cat": 21,
+  "focus": "relay protocol exploit",
+  "slug": "relay-protocol-exploit-solver-funds",
+  "toc": true,
+  "title": "Relay protocol exploit: $10.9 million taken as Relay pauses every chain",
+  "seo": "Relay Protocol Exploit: 5 Critical Facts on the $10.9M Loss",
+  "dek": "Relay paused all supported chains after an exploit on Jan. 1 that investigators put near $10.9 million, and the protocol says most of it was solver capital, not user funds.",
+  "meta": "The Relay protocol exploit took about $10.9 million on Jan. 1. See what Relay says it lost, the approvals dispute with Binance Wallet and what is unknown.",
+  "img": "img/H_relay.webp",
+  "img_alt": "Relay protocol exploit news: a purple bitcoin network graphic",
+  "img_caption": "A purple bitcoin network graphic used as a generic file image, by Davidstankiewicz, licensed CC BY-SA 4.0, via Wikimedia Commons. It does not show Relay systems."
+ },
+ "2": {
+  "src": "a2.src",
+  "cat": 3,
+  "focus": "alby hub breach",
+  "slug": "alby-hub-breach-cloud-wallets",
+  "toc": true,
+  "title": "Alby Hub breach: attackers drain bitcoin from cloud wallets",
+  "seo": "Alby Hub Breach: 5 Critical Facts on the Drained Wallets",
+  "dek": "Alby confirmed on Jan. 2 that attackers drained funds from some Alby Cloud wallets, shut its services and asked linked self-hosted Hub users to turn their wallets off.",
+  "meta": "The Alby Hub breach drained funds from hosted wallets. See the UTC timeline, the 449 transfers Galaxy tracked, the shutdown request and what Alby has not said.",
+  "img": "img/H_alby.webp",
+  "img_alt": "Alby Hub breach news: a visualization of the Bitcoin Lightning Network",
+  "img_caption": "Lightning Network visualization by StopAndDecrypt, licensed CC BY-SA 4.0, via Wikimedia Commons. It is a generic graphic, not Alby data."
+ },
+ "3": {
+  "src": "a3.src",
+  "cat": 8,
+  "focus": "trump iran strikes",
+  "slug": "trump-iran-strikes-total-victory",
+  "toc": true,
+  "title": "Trump Iran strikes to go on until 'total victory' as Congress flips",
+  "seo": "Trump Iran Strikes: 5 Critical Facts on Total Victory",
+  "dek": "Trump said at Mar-a-Lago that US and Israeli strikes on Iran will continue until every military objective is met, as Democrats prepare war powers votes when Congress changes hands.",
+  "meta": "The Trump Iran strikes resumed Jan. 1, hitting 1,000 targets. See what Trump and Rubio said, the unverified casualty claims and what Congress can do next.",
+  "img": "img/H_nat.webp",
+  "img_alt": "Trump Iran strikes news: the Natanz nuclear facility in Iran",
+  "img_caption": "Natanz facility in a 2022 photo by Parsa 2au, licensed CC BY-SA 4.0, via Wikimedia Commons. It was taken well before the Jan. 1 strikes."
+ },
+ "4": {
+  "src": "a4.src",
+  "cat": 9,
+  "focus": "brendan dassey commutation",
+  "slug": "brendan-dassey-commutation-evers",
+  "toc": true,
+  "title": "Brendan Dassey commutation: Evers cuts 12 years off his parole date",
+  "seo": "Brendan Dassey Commutation: 5 Essential Facts on 2036",
+  "dek": "Gov. Tony Evers commuted Brendan Dassey's life sentence on Jan. 1, moving his earliest parole date to February 2036, while Teresa Halbach's family and a former prosecutor objected.",
+  "meta": "The Brendan Dassey commutation moves parole from 2048 to 2036. See what Evers cited, who objected, the 24 cases on the list and why it is not a pardon.",
+  "img": "img/H_wi.webp",
+  "img_alt": "Brendan Dassey commutation news: the Wisconsin State Capitol in Madison",
+  "img_caption": "The Wisconsin State Capitol in Madison, photo by Yinan Chen, public domain, via Wikimedia Commons."
+ }
+}

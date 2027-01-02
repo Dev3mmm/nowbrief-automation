@@ -1,0 +1,43 @@
+- The Alby Hub breach was confirmed on Jan. 2, when Alby said attackers gained access to some of its systems and drained funds from some Alby Cloud customers.
+
+- Galaxy's Alex Thorn tracked 449 transfers totaling about 3.23 BTC, roughly $152,000, to one address, but Alby has not said those are customer losses.
+
+- Alby has not said how attackers got in, how many people lost money or when it is safe to restart, and it asked linked self-hosted Hub users to shut down.
+
+Alby's hosted bitcoin Lightning wallets went offline on Jan. 2 after the company said [attackers had broken into its systems](https://www.secure.com/news/alby-breach), and how far the damage runs is still unstated.
+
+## The Alby timeline, in UTC
+
+The first on-chain sign came on Jan. 1 at 18:13, when a single address began receiving payments. At 3:40 on Jan. 2 Alby posted its first notice, saying attackers had gained access to some of its systems. At 10:55 it went further and confirmed that funds had been drained from some Alby Cloud users.
+
+Users had already reported bitcoin leaving their wallets without their knowledge, according to the [Cryptonomist report](https://en.cryptonomist.ch/2027/01/02/alby-wallet-breach/).
+
+## What the Alby Hub breach touches
+
+Alby runs hosted Lightning wallets and also publishes the Alby Hub software, which people can run on their own hardware. The company's statement covered the hosted service. It shut its services down, and it asked anyone running a Hub at home with a linked Alby account to turn that Hub off for now.
+
+The link matters because a linked account can send payments through the Hub over Nostr Wallet Connect, inside a budget the user sets. Alby called the shutdown request a precaution. Nothing public shows that the attackers used that account link.
+
+## 449 transfers into one address
+
+Galaxy Digital's head of research, Alex Thorn, counted 449 transfers to the same address, about 3.23 BTC in total. Secure.com's write-up reports that 240 of those were direct on-chain balance withdrawals and 209 were swaps of Lightning balances to on-chain coins.
+
+!img img/H_alby.webp | A visualization of the Bitcoin Lightning Network | Lightning Network visualization by StopAndDecrypt, licensed CC BY-SA 4.0, via Wikimedia Commons. It is a generic graphic, not Alby data.
+
+Two caveats apply. Alby has not tied that address to the breach, and a single customer can control several wallets, so 449 transfers need not mean 449 victims. The Alby Hub breach total could therefore be higher or lower than the roughly $152,000 on-chain trail.
+
+## Self-hosted Hub owners and the closing rush
+
+Some people running Hubs on their own machines also reported missing funds, both on-chain and in Lightning balances. Alby has not linked these losses to the incident.
+
+Some users were told online to close channels. Researchers said most of those closures swept straight to the attacker's address, according to Secure.com, which makes that advice risky. Alby itself has not asked users to close channels or move funds.
+
+## What Alby has not said yet
+
+The list of gaps is long. Alby has published no advisory or fix. It has not said how the attackers got in, when it detected them, how many customers were affected or how much was taken.
+
+The pattern echoes another holiday-week case in NOWBRIEF's coverage of the [Coinbase deposit bug](https://nowbrief.news/crypto/coinbase-hack-deposit-bug-christmas/), where the company's account and the on-chain numbers did not match for days.
+
+Alby's own words so far are brief: two short notices on X, a confirmation that funds moved and a request to power down. That leaves readers with a narrow set of confirmed facts and a wide set of open ones, including whether the hosted and self-hosted losses share one cause.
+
+Until Alby publishes a post-mortem, the Alby Hub breach is best read as a confirmed intrusion with an unconfirmed loss. Hosted users should watch Alby's own channels, and anyone with a linked self-hosted Hub should follow the shutdown request.
